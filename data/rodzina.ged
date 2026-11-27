@@ -1,0 +1,891 @@
+0 HEAD
+1 SOUR GENEALOGIA_LUBARTOW
+2 VERS 3.0
+2 NAME Pelne Drzewo 10 Pokolen: Stepinscy, Podlesni, Wiackowie i Urbanowie (1746-2026)
+1 DATE 26 NOV 2026
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Piotr /Szymanski/
+1 SEX M
+0 @I2@ INDI
+1 NAME Waclaw /Stepinski/
+1 NICK mlodszy
+1 SEX M
+1 BIRT
+2 DATE ABT 1928
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 5 FEB 2010
+2 PLAC Lubartow, Polska
+1 BURI
+2 PLAC Cmentarz sw. Anny w Lubartowie, grob XX/11
+1 FAMS @F2@
+1 FAMC @F3@
+0 @I3@ INDI
+1 NAME Helena /Wiancek/
+1 SEX F
+1 BIRT
+2 DATE ABT 1932
+2 PLAC Lisow / Lubartow, Polska
+1 FAMS @F2@
+1 FAMC @F20@
+0 @I4@ INDI
+1 NAME Waclaw /Stepinski/
+1 NICK starszy
+1 SEX M
+1 OCCU murarz
+1 BIRT
+2 DATE 1890
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 124/1890
+1 DEAT
+2 DATE 2 NOV 1952
+2 PLAC Lubartow, Polska
+1 BURI
+2 PLAC Grob XX/11
+1 FAMS @F3@
+1 FAMC @F4@
+0 @I5@ INDI
+1 NAME Wanda /Podlesna/
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Zagrody Lubartowskie, Polska
+2 NOTE Akt nr 47/1898
+1 DEAT
+2 DATE 2 DEC 1982
+2 PLAC Lubartow, Polska
+1 BURI
+2 PLAC Grob XX/11
+1 FAMS @F3@
+1 FAMC @F5@
+0 @I6@ INDI
+1 NAME Henryk /Stepinski/
+1 SEX M
+1 BIRT
+2 DATE ABT 1919
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 10 SEP 1941
+2 PLAC Lubartow, Polska
+1 FAMC @F3@
+0 @I7@ INDI
+1 NAME Jan /Stepinski/
+1 SEX M
+1 BIRT
+2 DATE 1859
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 154/1859
+1 DEAT
+2 DATE 26 JAN 1929
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 27/1929, grob X/471
+1 FAMS @F4@
+1 FAMC @F6@
+0 @I8@ INDI
+1 NAME Marianna /Kosiarska/
+1 SEX F
+1 BIRT
+2 DATE 1863
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 177/1863
+1 DEAT
+2 DATE 26 APR 1946
+2 PLAC Lubartow, Polska
+2 NOTE Grob X/471
+1 FAMS @F4@
+1 FAMC @F7@
+0 @I9@ INDI
+1 NAME Wawrzyniec /Podlesny/
+1 SEX M
+1 OCCU rolnik na Zagrodach
+1 BIRT
+2 DATE 1857
+2 PLAC Zagrody Lubartowskie, Polska
+2 NOTE Akt nr 111/1857
+1 DEAT
+2 DATE 11 MAY 1929
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 145/1929, grob XVIII/34
+1 FAMS @F5@
+1 FAMC @F8@
+0 @I10@ INDI
+1 NAME Aleksandra /Zienkiewicz/
+1 SEX F
+1 DEAT
+2 DATE 1902
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 215/1902
+1 FAMS @F5@
+0 @I11@ INDI
+1 NAME Ludwik /Stepinski/
+1 SEX M
+1 BIRT
+2 DATE 1825
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1901
+2 PLAC Lubartow, Polska
+1 FAMS @F6@
+1 FAMC @F9@
+0 @I12@ INDI
+1 NAME Karolina /Danielkiewicz/
+1 SEX F
+1 BIRT
+2 DATE 1828
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1899
+2 PLAC Lubartow, Polska
+1 FAMS @F6@
+1 FAMC @F10@
+0 @I13@ INDI
+1 NAME Tomasz /Kosiarski/
+1 SEX M
+1 BIRT
+2 DATE 1824
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1877
+2 PLAC Lubartow, Polska
+1 FAMS @F7@
+1 FAMC @F11@
+0 @I14@ INDI
+1 NAME Tekla /Dziedzic/
+1 SEX F
+1 BIRT
+2 DATE 1839
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1885
+2 PLAC Lubartow, Polska
+1 FAMS @F7@
+1 FAMC @F12@
+0 @I15@ INDI
+1 NAME Mikolaj /Podlesny/
+1 SEX M
+1 BIRT
+2 DATE ABT 1831
+1 DEAT
+2 DATE 1898
+2 PLAC Lubartow, Polska
+1 FAMS @F8@
+0 @I16@ INDI
+1 NAME Krystyna /Pytys/
+1 SEX F
+1 BIRT
+2 DATE 1835
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1881
+2 PLAC Lubartow, Polska
+1 FAMS @F8@
+1 FAMC @F13@
+0 @I17@ INDI
+1 NAME Pawel /Stepinski/
+1 SEX M
+1 BIRT
+2 DATE 27 JUN 1785
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1837
+2 PLAC Lubartow, Polska
+1 FAMS @F9@
+1 FAMC @F14@
+0 @I18@ INDI
+1 NAME Marianna /Jukowska/
+1 SEX F
+1 BIRT
+2 DATE ABT 1788
+1 DEAT
+2 DATE 1846
+2 PLAC Lubartow, Polska
+1 FAMS @F9@
+0 @I19@ INDI
+1 NAME Franciszek /Danielkiewicz/
+1 SEX M
+1 DEAT
+2 DATE 1842
+2 PLAC Lubartow, Polska
+1 FAMS @F10@
+0 @I20@ INDI
+1 NAME Katarzyna /Zmyslowska/
+1 SEX F
+1 FAMS @F10@
+0 @I21@ INDI
+1 NAME Lukasz /Kosiarski/
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1776
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 1841
+2 PLAC Lubartow, Polska
+1 FAMS @F11@
+1 FAMC @F15@
+0 @I22@ INDI
+1 NAME Malgorzata /Romanska/
+1 SEX F
+1 BIRT
+2 DATE ABT 1801
+1 FAMS @F11@
+1 FAMC @F16@
+0 @I23@ INDI
+1 NAME Jakub /Dziedzic/
+1 SEX M
+1 BIRT
+2 DATE ABT 1799
+2 PLAC Zagrody, Polska
+1 FAMS @F12@
+0 @I24@ INDI
+1 NAME Franciszka /Augustynowicz/
+1 SEX F
+1 BIRT
+2 DATE ABT 1813
+2 PLAC Zagrody, Polska
+1 FAMS @F12@
+0 @I25@ INDI
+1 NAME Krzysztof /Pytys/
+1 SEX M
+1 BIRT
+2 DATE ABT 1800
+1 DEAT
+2 DATE 1855
+2 PLAC Lubartow, Polska
+1 FAMS @F13@
+1 FAMC @F17@
+0 @I26@ INDI
+1 NAME Marianna /Tomasiak/
+1 SEX F
+1 BIRT
+2 DATE ABT 1808
+1 FAMS @F13@
+1 FAMC @F18@
+0 @I27@ INDI
+1 NAME Walenty /Stepinski/
+1 SEX M
+1 BIRT
+2 PLAC Przeworsk, Polska
+1 FAMS @F14@
+0 @I28@ INDI
+1 NAME Marianna /Sopczanka/
+1 SEX F
+1 BIRT
+2 DATE ABT 1749
+1 DEAT
+2 DATE 28 MAR 1809
+2 PLAC Lubartow, Polska
+1 FAMS @F14@
+0 @I29@ INDI
+1 NAME Szymon /Kosiarski/
+1 SEX M
+1 DEAT
+2 DATE 1820
+2 PLAC Lubartow, Polska
+1 FAMS @F15@
+0 @I30@ INDI
+1 NAME Agnieszka /Wielicka/
+1 SEX F
+1 DEAT
+2 DATE 1816
+2 PLAC Lubartow, Polska
+1 FAMS @F15@
+0 @I31@ INDI
+1 NAME Wawrzyniec /Romanski/
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1754
+2 PLAC Lucka, Polska
+1 DEAT
+2 DATE 1813
+2 PLAC Lucka, Polska
+1 FAMS @F16@
+1 FAMC @F19@
+0 @I32@ INDI
+1 NAME Marianna /Gregula/
+1 SEX F
+1 FAMS @F16@
+0 @I33@ INDI
+1 NAME Blazej /Pytys/
+1 SEX M
+1 DEAT
+2 DATE 1819
+2 PLAC Lisow, Polska
+1 FAMS @F17@
+0 @I34@ INDI
+1 NAME Regina /Panek/
+1 SEX F
+1 DEAT
+2 DATE 1832
+2 PLAC Lisow, Polska
+1 FAMS @F17@
+0 @I35@ INDI
+1 NAME Franciszek /Tomasiak/
+1 SEX M
+1 FAMS @F18@
+0 @I36@ INDI
+1 NAME Barbara /Nowak/
+1 SEX F
+1 FAMS @F18@
+0 @I37@ INDI
+1 NAME Jozef /Romanski/
+1 SEX M
+1 FAMS @F19@
+0 @I38@ INDI
+1 NAME Marianna /Romanska/
+1 SEX F
+1 FAMS @F19@
+0 @I39@ INDI
+1 NAME Mieczyslaw /Wiancek/
+1 SEX M
+1 BIRT
+2 DATE ABT 1938
+1 DEAT
+2 DATE 5 APR 2015
+2 PLAC Lubartow, Polska
+2 NOTE Grob XXI/113
+1 FAMC @F20@
+0 @I40@ INDI
+1 NAME Stanislaw /Wiancek/
+1 SEX M
+1 BIRT
+2 DATE 1905
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 48/1905
+1 DEAT
+2 DATE 10 JAN 1941
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 16/1941, grob XVI/192
+1 FAMS @F20@
+1 FAMC @F21@
+0 @I41@ INDI
+1 NAME Aniela /Urban/
+1 SEX F
+1 BIRT
+2 DATE 1907
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 168/1907
+1 DEAT
+2 DATE 8 FEB 1981
+2 PLAC Lubartow, Polska
+2 NOTE Grob XVI/192
+1 FAMS @F20@
+1 FAMC @F22@
+0 @I42@ INDI
+1 NAME Mikolaj /Wiancek/
+1 SEX M
+1 BIRT
+2 DATE 1863
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 187/1863
+1 DEAT
+2 DATE 1941
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 144/1941
+1 FAMS @F21@
+1 FAMC @F23@
+0 @I43@ INDI
+1 NAME Aniela /Wojtyl/
+1 SEX F
+1 BIRT
+2 DATE 1882
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 69/1882
+1 FAMS @F21@
+1 FAMC @F24@
+0 @I44@ INDI
+1 NAME Szymon /Urban/
+1 SEX M
+1 BIRT
+2 DATE 1871
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 293/1871
+1 FAMS @F22@
+1 FAMC @F25@
+0 @I45@ INDI
+1 NAME Katarzyna /Socha/
+1 SEX F
+1 BIRT
+2 DATE 1878
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 57/1878
+1 FAMS @F22@
+1 FAMC @F26@
+0 @I46@ INDI
+1 NAME Pawel /Wiancek/
+1 SEX M
+1 FAMS @F23@
+0 @I47@ INDI
+1 NAME Franciszka /Mieduch/
+1 SEX F
+1 FAMS @F23@
+0 @I48@ INDI
+1 NAME Jozef /Wojtyl/
+1 SEX M
+1 BIRT
+2 DATE 1837
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 37/1837
+1 FAMS @F24@
+1 FAMC @F27@
+0 @I49@ INDI
+1 NAME Franciszka /Rybicka/
+1 SEX F
+1 BIRT
+2 DATE 1855
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 84/1855
+1 FAMS @F24@
+1 FAMC @F28@
+0 @I50@ INDI
+1 NAME Michal /Urban/
+1 SEX M
+1 BIRT
+2 DATE 1833
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 125/1833
+1 FAMS @F25@
+1 FAMC @F29@
+0 @I51@ INDI
+1 NAME Marianna /Bordzol/
+1 SEX F
+1 BIRT
+2 DATE 1835
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 161/1835
+1 FAMS @F25@
+1 FAMC @F30@
+0 @I52@ INDI
+1 NAME Franciszek /Socha/
+1 SEX M
+1 BIRT
+2 DATE 1833
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 132/1833
+1 FAMS @F26@
+1 FAMC @F31@
+0 @I53@ INDI
+1 NAME Katarzyna /Lisek/
+1 SEX F
+1 FAMS @F26@
+0 @I54@ INDI
+1 NAME Michal /Wojtyl/
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1806
+2 PLAC Lisow, Polska
+1 DEAT
+2 DATE 1855
+2 PLAC Lubartow, Polska
+1 FAMS @F27@
+1 FAMC @F32@
+0 @I55@ INDI
+1 NAME Wiktoria /Miduch/
+1 SEX F
+1 BIRT
+2 DATE 1812
+2 PLAC Lisow, Polska
+1 FAMS @F27@
+1 FAMC @F33@
+0 @I56@ INDI
+1 NAME Franciszek /Rybicki/
+1 SEX M
+1 BIRT
+2 DATE ABT 1808
+1 FAMS @F28@
+0 @I57@ INDI
+1 NAME Petronela /Lipska/
+1 SEX F
+1 BIRT
+2 DATE ABT 1817
+1 FAMS @F28@
+0 @I58@ INDI
+1 NAME Jozef /Urban/
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1807
+2 PLAC Baranowka, Polska
+1 FAMS @F29@
+1 FAMC @F34@
+0 @I59@ INDI
+1 NAME Marianna /Kozak/
+1 SEX F
+1 BIRT
+2 DATE ABT 1808
+1 FAMS @F29@
+1 FAMC @F35@
+0 @I60@ INDI
+1 NAME Adam /Bordzol/
+1 SEX M
+1 BIRT
+2 DATE ABT 1802
+1 FAMS @F30@
+0 @I61@ INDI
+1 NAME Agnieszka /Misiak/
+1 SEX F
+1 BIRT
+2 DATE ABT 1804
+1 FAMS @F30@
+1 FAMC @F36@
+0 @I62@ INDI
+1 NAME Lukasz /Socha/
+1 SEX M
+1 BIRT
+2 DATE 11 OCT 1806
+2 PLAC Lisow, Polska
+1 DEAT
+2 DATE 1860
+2 PLAC Lubartow, Polska
+1 FAMS @F31@
+1 FAMC @F37@
+0 @I63@ INDI
+1 NAME Katarzyna /Kubik/
+1 SEX F
+1 FAMS @F31@
+1 FAMC @F38@
+0 @I64@ INDI
+1 NAME Jakub /Wojtyl/
+1 SEX M
+1 BIRT
+2 DATE ABT 1780
+1 FAMS @F32@
+0 @I65@ INDI
+1 NAME Franciszka /Wlodarczyk/
+1 SEX F
+1 BIRT
+2 DATE 23 MAY 1779
+2 PLAC Leszkowice, Polska
+1 FAMS @F32@
+0 @I66@ INDI
+1 NAME Wojciech /Miduch/
+1 SEX M
+1 BIRT
+2 DATE ABT 1785
+1 FAMS @F33@
+0 @I67@ INDI
+1 NAME Marianna /Praczyk/
+1 SEX F
+1 BIRT
+2 DATE ABT 1789
+2 PLAC Lisow, Polska
+1 FAMS @F33@
+0 @I68@ INDI
+1 NAME Kazimierz /Urban/
+1 SEX M
+1 BIRT
+2 DATE 2 MAR 1789
+2 PLAC Baranowka, Polska
+1 DEAT
+2 DATE 1821
+2 PLAC Baranowka, Polska
+1 FAMS @F34@
+0 @I69@ INDI
+1 NAME Katarzyna /Pszczola/
+1 SEX F
+1 FAMS @F34@
+0 @I70@ INDI
+1 NAME Wojciech /Kozak/
+1 SEX M
+1 BIRT
+2 DATE 27 MAR 1787
+2 PLAC Baranowka, Polska
+1 FAMS @F35@
+0 @I71@ INDI
+1 NAME Katarzyna /Mazurek/
+1 SEX F
+1 FAMS @F35@
+0 @I72@ INDI
+1 NAME Stanislaw /Misiak/
+1 SEX M
+1 BIRT
+2 DATE ABT 1746
+1 DEAT
+2 DATE 26 JUL 1806
+2 PLAC Szczekarkow, Polska
+1 FAMS @F36@
+0 @I73@ INDI
+1 NAME Antonina /Bednarz/
+1 SEX F
+1 FAMS @F36@
+0 @I74@ INDI
+1 NAME Jan /Socha/
+1 SEX M
+1 DEAT
+2 DATE 1817
+2 PLAC Lisow, Polska
+1 FAMS @F37@
+0 @I75@ INDI
+1 NAME Salomea /Mieduch/
+1 SEX F
+1 BIRT
+2 DATE ABT 1760
+1 DEAT
+2 DATE 1840
+2 PLAC Lubartow, Polska
+1 FAMS @F37@
+0 @I76@ INDI
+1 NAME Dionizy /Kubik/
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1764
+2 PLAC Brzeziny, Polska
+1 FAMS @F38@
+0 @I77@ INDI
+1 NAME Katarzyna /Ligeza/
+1 SEX F
+1 FAMS @F38@
+0 @F2@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+0 @F3@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 MARR
+2 DATE 23 FEB 1919
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 52/1919
+1 CHIL @I6@
+1 CHIL @I2@
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 MARR
+2 DATE 1882
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 44/1882
+1 CHIL @I4@
+0 @F5@ FAM
+1 HUSB @I9@
+1 WIFE @I10@
+1 MARR
+2 DATE 1893
+2 PLAC Konopnica, Polska
+2 NOTE Akt nr 7/1893
+1 CHIL @I5@
+0 @F6@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 MARR
+2 DATE 1846
+2 PLAC Lubartow, Polska
+1 CHIL @I7@
+0 @F7@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 MARR
+2 DATE 1862
+2 PLAC Lubartow, Polska
+1 CHIL @I8@
+0 @F8@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 MARR
+2 DATE 1856
+2 PLAC Lubartow, Polska
+1 CHIL @I9@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 MARR
+2 DATE 1818
+2 PLAC Lubartow, Polska
+1 CHIL @I11@
+0 @F10@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I12@
+0 @F11@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 MARR
+2 DATE 1819
+2 PLAC Lubartow, Polska
+1 CHIL @I13@
+0 @F12@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I14@
+0 @F13@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 MARR
+2 DATE 1824
+2 PLAC Lubartow, Polska
+1 CHIL @I16@
+0 @F14@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 MARR
+2 DATE 7 NOV 1773
+2 PLAC Lubartow, Polska
+1 CHIL @I17@
+0 @F15@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 MARR
+2 DATE 12 FEB 1764
+2 PLAC Lubartow, Polska
+1 CHIL @I21@
+0 @F16@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 MARR
+2 DATE 1784
+2 PLAC Lucka, Polska
+1 CHIL @I22@
+0 @F17@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I25@
+0 @F18@ FAM
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I26@
+0 @F19@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I31@
+0 @F20@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 MARR
+2 DATE 1930
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 37/1930
+1 CHIL @I3@
+1 CHIL @I39@
+0 @F21@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 MARR
+2 DATE 1900
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 56/1900
+1 CHIL @I40@
+0 @F22@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 MARR
+2 DATE 1897
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 15/1897
+1 CHIL @I41@
+0 @F23@ FAM
+1 HUSB @I46@
+1 WIFE @I47@
+1 MARR
+2 DATE 1862
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 36/1862
+1 CHIL @I42@
+0 @F24@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 MARR
+2 DATE 1872
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 32/1872
+1 CHIL @I43@
+0 @F25@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 MARR
+2 DATE 1852
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 36/1852
+1 CHIL @I44@
+0 @F26@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 MARR
+2 DATE 1876
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 60/1876
+1 CHIL @I45@
+0 @F27@ FAM
+1 HUSB @I54@
+1 WIFE @I55@
+1 MARR
+2 DATE 1832
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 25/1832
+1 CHIL @I48@
+0 @F28@ FAM
+1 HUSB @I56@
+1 WIFE @I57@
+1 MARR
+2 DATE 1835
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 19/1835
+1 CHIL @I49@
+0 @F29@ FAM
+1 HUSB @I58@
+1 WIFE @I59@
+1 MARR
+2 DATE 1826
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 8/1826
+1 CHIL @I50@
+0 @F30@ FAM
+1 HUSB @I60@
+1 WIFE @I61@
+1 MARR
+2 DATE 1821
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 6/1821
+1 CHIL @I51@
+0 @F31@ FAM
+1 HUSB @I62@
+1 WIFE @I63@
+1 MARR
+2 DATE 1826
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 5/1826
+1 CHIL @I52@
+0 @F32@ FAM
+1 HUSB @I64@
+1 WIFE @I65@
+1 MARR
+2 DATE 8 FEB 1802
+2 PLAC Lisow, Polska
+1 CHIL @I54@
+0 @F33@ FAM
+1 HUSB @I66@
+1 WIFE @I67@
+1 MARR
+2 DATE 22 NOV 1807
+2 PLAC Lisow, Polska
+1 CHIL @I55@
+0 @F34@ FAM
+1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I58@
+0 @F35@ FAM
+1 HUSB @I70@
+1 WIFE @I71@
+1 MARR
+2 DATE 31 JAN 1803
+2 PLAC Baranowka, Polska
+1 CHIL @I59@
+0 @F36@ FAM
+1 HUSB @I72@
+1 WIFE @I73@
+1 MARR
+2 DATE 1783
+2 PLAC Szczekarkow, Polska
+1 CHIL @I61@
+0 @F37@ FAM
+1 HUSB @I74@
+1 WIFE @I75@
+1 CHIL @I62@
+0 @F38@ FAM
+1 HUSB @I76@
+1 WIFE @I77@
+1 MARR
+2 DATE 1792
+2 PLAC Brzeziny, Polska
+1 CHIL @I63@
+0 TRLR

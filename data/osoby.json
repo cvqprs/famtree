@@ -1,0 +1,15 @@
+{
+  "projekt": "Pełne Dwuskrzydłowe Drzewo 10 Pokoleń: Stępińscy, Podleśni, Wiąckowie i Urbanowie (1746–2026)",
+  "data_aktualizacji": "2026-11-26",
+  "liczba_pokolen": 10,
+  "liczba_osob_gedcom": 77,
+  "zakres_chronologiczny": "ok. 1746–2026",
+  "główne_rody": ["Stępiński", "Podleśny", "Kosiarski", "Wiącek", "Urban", "Wojtyl", "Socha", "Pytyś", "Danielkiewicz", "Romański", "Kubik", "Miduch / Międuch"],
+  "groby_rodzinne_lubartow": [
+    { "kwatera": "XX/11", "opis": "Wacław i Wanda Stępińscy (prapradziadkowie), Henryk (†1941) oraz Wacław mł. (†2010, pradziadek)" },
+    { "kwatera": "XVI/192", "opis": "Stanisław Wiącek (*1905, †10.01.1941, l. 35) i Aniela z Urbanów Wiącek (*1907, †08.02.1981, l. 74) – rodzice prababci Heleny!" },
+    { "kwatera": "X/471", "opis": "Jan Stępiński (*1859, †26.01.1929) i Marianna z Kosiarskich (*1863, †26.04.1946) – 3×pradziadkowie" },
+    { "kwatera": "XVIII/34", "opis": "Wawrzyniec Podleśny (*1857, †11.05.1929) – 3×pradziadek z Zagród" },
+    { "kwatera": "XXI/113", "opis": "Mieczysław Wiącek (†2015, brat prababci Heleny) z żoną Aliną (†2016) oraz Janiną Twardzisz i Stanisławem Pytysiem" }
+  ]
+}

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Drzewo Genealogiczne (1746–2026): Stępińscy, Podleśni, Wiąckowie i Urbanowie</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .card-hover { transition: all 0.2s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.12); }
+    .active-card { border-color: #4f46e5 !important; background-color: #eef2ff !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+  <header class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white shadow-xl border-b border-indigo-900">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center">
+          <i class="fa-solid fa-tree text-amber-400 text-2xl"></i>
+        </div>
+        <div>
+          <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">Stępińscy • Podleśni • Wiąckowie • Urbanowie</h1>
+          <p class="text-indigo-200 text-sm mt-0.5">Pełne dwuskrzydłowe drzewo 10 pokoleń (1746–2026) • Lubartów, Zagrody, Lisów, Baranówka, Łucka i Przeworsk</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a href="stepinscy-podlesni.html" class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-indigo-500 text-white hover:bg-indigo-400 transition shadow">
+          <i class="fa-solid fa-trowel-bricks mr-1.5"></i> Kronika Stępińskich i Podleśnych →
+        </a>
+        <a href="babcia-hela.html" class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-400 text-slate-950 hover:bg-amber-300 transition shadow">
+          <i class="fa-solid fa-book-open mr-1.5"></i> Kronika Babci Heli →
+        </a>
+        <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">
+          <i class="fa-solid fa-crown mr-1.5"></i> 77 Osób w GEDCOM (10 Pokoleń)
+        </span>
+        <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+          <i class="fa-solid fa-scroll mr-1.5"></i> 70+ Metryk Archiwalnych
+        </span>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 flex gap-2 border-t border-indigo-900/60 pt-3">
+      <button onclick="switchTab('tree')" id="tab-tree" class="px-4 py-2.5 text-sm font-bold rounded-t-lg bg-slate-50 text-indigo-950">
+        <i class="fa-solid fa-sitemap mr-1.5"></i> Drzewo 10 Pokoleń (I–X)
+      </button>
+      <button onclick="switchTab('records')" id="tab-records" class="px-4 py-2.5 text-sm font-semibold rounded-t-lg text-indigo-200 hover:bg-indigo-900/50">
+        <i class="fa-solid fa-book-bible mr-1.5"></i> Katalog Metryk (1754–1941)
+      </button>
+      <button onclick="switchTab('graves')" id="tab-graves" class="px-4 py-2.5 text-sm font-semibold rounded-t-lg text-indigo-200 hover:bg-indigo-900/50">
+        <i class="fa-solid fa-monument mr-1.5"></i> Mapa 9 Grobów w Lubartowie
+      </button>
+    </div>
+  </header>
+
+  <main id="view-tree" class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <div class="lg:col-span-2 space-y-6">
+      <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-wrap items-center gap-2 shadow-sm">
+        <span class="text-xs font-bold uppercase text-slate-400 mr-1"><i class="fa-solid fa-filter mr-1"></i> Gałąź:</span>
+        <button onclick="filterLine('all')" class="line-btn px-3 py-1 rounded-full text-xs font-bold bg-indigo-600 text-white" data-line="all">Całe Drzewo</button>
+        <button onclick="filterLine('stepinski')" class="line-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-line="stepinski">Stępińscy & Kosiarscy</button>
+        <button onclick="filterLine('podlesny')" class="line-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-line="podlesny">Podleśni & Pytysiowie</button>
+        <button onclick="filterLine('wiacek')" class="line-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-line="wiacek">Wiąckowie & Wojtylowie</button>
+        <button onclick="filterLine('urban')" class="line-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-line="urban">Urbanowie & Sochowie</button>
+      </div>
+      <div id="generations-container" class="space-y-8"></div>
+    </div>
+
+    <aside class="space-y-6">
+      <div class="bg-white border-2 border-indigo-100 rounded-2xl p-6 shadow-md sticky top-6">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+          <span id="detail-gen" class="text-xs font-bold px-2.5 py-1 rounded bg-indigo-100 text-indigo-800">Pokolenie V</span>
+          <span id="detail-branch" class="text-xs font-semibold text-slate-400">Szczegóły</span>
+        </div>
+        <h3 id="detail-name" class="text-xl font-extrabold text-slate-900 mt-3">Wybierz przodka</h3>
+        <p id="detail-dates" class="text-sm font-medium text-indigo-600 mt-0.5"></p>
+        <div id="detail-body" class="mt-4 space-y-3 text-sm text-slate-700"></div>
+      </div>
+    </aside>
+  </main>
+
+  <section id="view-records" class="hidden max-w-7xl mx-auto px-6 py-8">
+    <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+      <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row justify-between sm:items-center gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Katalog Aktów Metrykalnych Obie Połowy Drzewa (1754–1941)</h2>
+          <p class="text-xs text-slate-500 mt-1">Parafia św. Anny w Lubartowie (Lubartów, Zagrody, Lisów, Baranówka, Łucka, Brzeziny, Szczekarków) i Konopnica</p>
+        </div>
+        <input id="record-search" oninput="renderRecords()" type="text" placeholder="Szukaj nazwiska, roku lub wsi..." class="px-4 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500 w-full sm:w-72">
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-100 text-slate-600 text-xs uppercase">
+            <tr>
+              <th class="px-5 py-3">Rok</th>
+              <th class="px-5 py-3">Akt</th>
+              <th class="px-5 py-3">Typ</th>
+              <th class="px-5 py-3">Miejsce</th>
+              <th class="px-5 py-3">Osoby</th>
+              <th class="px-5 py-3">Rodzice / Szczegóły</th>
+            </tr>
+          </thead>
+          <tbody id="records-tbody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="view-graves" class="hidden max-w-7xl mx-auto px-6 py-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="graves-grid"></div>
+  </section>
+
+  <script>
+    const people = [
+      { id: "P10_All", gen: 10, genTitle: "Pokolenie X • 7×pradziadkowie (połowa XVIII w., czasy saskie)", line: "urban", name: "Romańscy (Łucka), Kubikowie (Brzeziny), Urbanowie i Kozakowie (Baranówka), Włodarczykowie (Leszkowice)", dates: "żyjący ok. 1720–1779 • wsie parafii Lubartów", badge: "XVIII wiek", info: [
+        ["Józef i Marianna Romańscy", "Wieś Łucka – rodzice Wawrzyńca Romańskiego (* 30.07.1754)"],
+        ["Maciej i Marianna Kubikowie", "Wieś Brzeziny – rodzice Dionizego Kubika (* 16.10.1764)"],
+        ["Bartłomiej i Marianna Włodarczykowie", "Wieś Leszkowice – rodzice Franciszki Wojtylowej (* 23.05.1779)"],
+        ["Wojciech Urban & Marianna Kanadys", "Wieś Baranówka – rodzice Kazimierza Urbana (* 02.03.1789)"],
+        ["Szymon i Jadwiga Kozakowie", "Wieś Baranówka – rodzice Wojciecha Kozaka (* 27.03.1787)"]
+      ]},
+      { id: "P9_Step", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "stepinski", name: "Walenty Stępiński & Marianna Sopczanka", dates: "Ślub: 07.11.1773 (Lubartów, akt 995) • Marianna † 28.03.1809", badge: "Z Przeworska!", info: [
+        ["Pochodzenie", "Walenty przybył do Lubartowa z Przeworska tuż po I rozbiorze Polski (1772/1773)"],
+        ["Kosiarscy & Romańscy", "W tym samym pokoleniu: Szymon Kosiarski & Agnieszka Wielicka (ślub 12.02.1764, akt 634) oraz Wawrzyniec Romański (*1754) & Marianna Greguła (ślub 1784)"]
+      ]},
+      { id: "P9_Pyt", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "podlesny", name: "Błażej Pytyś & Regina z Panków (+ Tomasiakowie)", dates: "Błażej † 1819/10 (Lisów) • Regina † 1832/37 (Lisów)", badge: "Lisów / Zagrody", info: [
+        ["Wspólny korzeń z grobem XXI/113", "Z tej samej pary pochodzą zarówno praprababcia Wanda Podleśna, jak i Stanisław Pytyś (†1938) z grobu Mieczysława Wiącka!"]
+      ]},
+      { id: "P9_Wiac", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "wiacek", name: "Jakub Wojtyl & Franciszka Włodarczyk + Wojciech Miduch & Marianna Praczyk", dates: "Śluby w Lisowie: 08.02.1802 oraz 22.11.1807", badge: "Wieś Lisów", info: [
+        ["Lisów na przełomie wieków", "Przodkowie ze strony 3×prababci Anieli z Wojtylów Wiąckowej, zamieszkujący wieś Lisów od XVIII wieku"]
+      ]},
+      { id: "P9_Urb", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "urban", name: "Kazimierz Urban, Jan Socha, Dionizy Kubik (*1764) i Stanisław Misiak (* ok. 1746)", dates: "Baranówka, Lisów, Brzeziny i Szczekarków (XVIII w.)", badge: "4 wsie parafii", info: [
+        ["Stanisław Misiak (* ok. 1746, † 26.07.1806)", "Żył 60 lat w Szczekarkowie, ożeniony w 1783 r. z Antoniną Bednarz"],
+        ["Jan Socha (†1817) & Salomea Międuch (* ok. 1760, †1840)", "Gospodarze w Lisowie – Salomea dożyła 80 lat!"],
+        ["Dionizy Kubik (* 16.10.1764) & Katarzyna Ligęza", "Ślub w 1792 r. w Brzezinach"]
+      ]},
+      { id: "P8_Step", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "stepinski", name: "Paweł Stępiński (*1785) & Marianna Jukowska + Łukasz Kosiarski (*1776) & Małgorzata Romańska", dates: "Śluby w Lubartowie: 1818/35 oraz 1819/53", badge: "Lubartów / Łucka", info: [
+        ["Dodatkowo w tym pokoleniu", "Franciszek Danielkiewicz (†1842/75) & Katarzyna Zmysłowska oraz Jakub Dziedzic & Franciszka Augustynowicz z Zagród"]
+      ]},
+      { id: "P8_Pod", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "podlesny", name: "Krzysztof Pytyś (* ok. 1800, †1855) & Marianna Tomasiak", dates: "Ślub: 1824 r., akt 14 (Lubartów)", badge: "Lubartów", info: [
+        ["Dzieci", "Krystyna Pytyś (*1835 – matka Wawrzyńca Podleśnego) oraz Paweł Pytyś (*1843 – ojciec Stanisława Pytysia z grobu XXI/113)"]
+      ]},
+      { id: "P8_Wiac", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "wiacek", name: "Michał Wojtyl (*1806, Lisów) & Wiktoria Miduch (*1812, Lisów) + Franciszek Rybicki & Petronela Lipska", dates: "Śluby: 1832/25 oraz 1835/19 (Lubartów)", badge: "Lisów", info: [
+        ["Michał Wojtyl", "Urodzony 30.09.1806 r. w Lisowie, zmarł w 1855 r. (akt 63)"]
+      ]},
+      { id: "P8_Urb", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "urban", name: "Józef Urban (*1807) & Marianna Kozak + Łukasz Socha (*1806, Lisów) & Katarzyna Kubik", dates: "Śluby w 1826 r. (akt 8 i akt 5) oraz Adam Bordzoł & Agnieszka Misiak (1821/6)", badge: "Baranówka & Lisów", info: [
+        ["Dwa śluby w jednym 1826 roku!", "Obie pary 5×pradziadków ze strony praprababci Anieli Urban brały ślub w kościele św. Anny w tym samym 1826 roku (akty nr 5 i nr 8)!"]
+      ]},
+      { id: "P7_Step", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "stepinski", name: "Ludwik Stępiński (*1825) & Karolina Danielkiewicz (*1828) + Tomasz Kosiarski (*1824) & Tekla Dziedzic (*1839)", dates: "Śluby: 1846/44 oraz 1862/53", badge: "Lubartów", info: [
+        ["Potomstwo", "Rodzice Jana Stępińskiego (*1859) i Marianny Kosiarskiej (*1863)"]
+      ]},
+      { id: "P7_Pod", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "podlesny", name: "Mikołaj Podleśny (†1898) & Krystyna Pytyś (*1835, †1881)", dates: "Ślub: 1856 r., akt 39 (Lubartów)", badge: "Zagrody", info: [
+        ["Potomstwo", "Rodzice Wawrzyńca Podleśnego (*1857, akt 111) i siedmiorga jego rodzeństwa"]
+      ]},
+      { id: "P7_Wiac", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "wiacek", name: "Paweł Wiącek & Franciszka Międuch (ślub 1862/36) + Józef Wojtyl (*1837) & Franciszka Rybicka (*1855)", dates: "Śluby: 1862/36 oraz 1872/32", badge: "Lisów / Lubartów", info: [
+        ["Rodzice Mikołaja i Anieli", "Przodkowie prapradziadka Stanisława Wiącka (*1905)"]
+      ]},
+      { id: "P7_Urb", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "urban", name: "Michał Urban (*1833) & Marianna Bordzoł (*1835) + Franciszek Socha (*1833) & Katarzyna Lisek", dates: "Śluby: 1852/36 oraz 1876/60", badge: "Lubartów", info: [
+        ["Rodzice Szymona i Katarzyny", "Przodkowie praprababci Anieli z Urbanów Wiąckowej (*1907)"]
+      ]},
+      { id: "P6_Step", gen: 6, genTitle: "Pokolenie VI • 3×pradziadkowie (Pra-pra-pradziadkowie)", line: "stepinski", name: "Jan Stępiński (*1859, †1929) & Marianna Kosiarska (*1863, †1946)", dates: "Ślub: 1882 r., akt 44 (Lubartów)", badge: "Grób X/471", info: [
+        ["Rodzice Wacława st.", "Mieli 9 dzieci w Lubartowie, w tym Wacława (*1890), Juliana (*1900) i Tadeusza (*1902)"]
+      ]},
+      { id: "P6_Pod", gen: 6, genTitle: "Pokolenie VI • 3×pradziadkowie (Pra-pra-pradziadkowie)", line: "podlesny", name: "Wawrzyniec Podleśny (*1857, †1929) & Aleksandra Zienkiewicz (†1902)", dates: "Ślub: 1893 r., akt 7 (par. Konopnica)", badge: "Grób XVIII/34", info: [
+        ["Rodzice Wandy", "Aleksandra zmarła w 1902 r. (akt 215), gdy Wanda miała 4 lata"]
+      ]},
+      { id: "P6_Wiac", gen: 6, genTitle: "Pokolenie VI • 3×pradziadkowie (Pra-pra-pradziadkowie)", line: "wiacek", name: "Mikołaj Wiącek (*1863/187, †1941/144) & Aniela Wojtyl (*1882/69)", dates: "2. ślub Mikołaja: 1900 r., akt 56 (Lubartów)", badge: "13 dzieci Mikołaja!", info: [
+        ["Rekordowa rodzina", "Mikołaj miał 9 dzieci z 1. żoną Zofią Wojtyl (m. 1882/22) oraz 4 dzieci z 2. żoną Anielą Wojtyl: Leona (*1902), STANISŁAWA (*1905/48), Julię (*1908) i Juliana (*1911)"],
+        ["Zgon", "Zmarł w 1941 r. (akt 144) – w tym samym roku co jego syn Stanisław!"]
+      ]},
+      { id: "P6_Urb", gen: 6, genTitle: "Pokolenie VI • 3×pradziadkowie (Pra-pra-pradziadkowie)", line: "urban", name: "Szymon Urban (*1871/293) & Katarzyna Socha (*1878/57)", dates: "Ślub: 1897 r., akt 15 (Lubartów)", badge: "Lubartów", info: [
+        ["Dzieci", "Wincenty (*1899), Stanisław (*1904), ANIELA (*1907/168 – matka prababci Heli!), Ignacy (*1910), Józefa (*1912)"]
+      ]},
+      { id: "P5_Step", gen: 5, genTitle: "Pokolenie V • Prapradziadkowie (Obie Połowy Drzewa!)", line: "stepinski", name: "Wacław Stępiński (st.) (*1890, †1952) & Wanda Podleśna (*1898, †1982)", dates: "Ślub: 23.02.1919 r. (akt 52) • murarz w Lubartowie", badge: "Grób XX/11", info: [
+        ["Rodzice pradziadka Wacława mł.", "Synowie: Henryk (* ok. 1919, † 10.09.1941) oraz Wacław mł. (* ok. 1928/29, † 05.02.2010)"]
+      ]},
+      { id: "P5_Wiac", gen: 5, genTitle: "Pokolenie V • Prapradziadkowie (Obie Połowy Drzewa!)", line: "wiacek", name: "Stanisław Wiącek (*1905/48, †10.01.1941/16) & Aniela Urban (*1907/168, †08.02.1981)", dates: "Ślub: 1930 r., akt 37 (Lubartów)", badge: "Grób XVI/192!", info: [
+        ["Rodzice prababci Heleny i wuja Mieczysława!", "Odnaleziony grób na cmentarzu św. Anny w Lubartowie: kwatera XVI/192 ('STANISŁAW LAT 35 ZM. 10.01.1941 / ANIELA LAT 74 ZM. 8.02.1981')"],
+        ["Wojenny dramat", "Stanisław zmarł w styczniu 1941 r. w wieku 35 lat, osierocając małą Helenę i 2-letniego Mieczysława. Aniela przeżyła męża o 40 lat!"]
+      ]},
+      { id: "P4_Main", gen: 4, genTitle: "Pokolenie IV • Pradziadkowie (oraz Pokolenia III–I)", line: "stepinski", name: "Wacław Stępiński (mł.) (†2010) & Helena z d. Wiącek", dates: "Połączenie linii Stępińskich/Podleśnych z linią Wiącków/Urbanów", badge: "Pradziadkowie", info: [
+        ["Pokolenia współczesne", "Pokolenie III: Dziadkowie → Pokolenie II: Rodzice → Pokolenie I: Piotr Szymański"]
+      ]}
+    ];
+
+    const records = [
+      ["1754", "30 VII", "Urodzenie", "Łucka", "Wawrzyniec Romański", "O: Józef Romański, M: Marianna"],
+      ["1764", "634 (12 II)", "Ślub", "Lubartów", "Szymon Kosiarski & Agnieszka Wielicka", "Najstarszy ślub linii Kosiarskich"],
+      ["1764", "16 X", "Urodzenie", "Brzeziny", "Dionizy (Dominik) Kubik", "O: Maciej Kubik, M: Marianna"],
+      ["1773", "995 (7 XI)", "Ślub", "Lubartów", "Walenty Stępiński & Marianna Sopczanka", "Walenty przybyły z PRZEWORSKA!"],
+      ["1779", "23 V", "Urodzenie", "Leszkowice", "Franciszka Włodarczyk", "O: Bartłomiej, M: Marianna (żona Jakuba Wojtyla)"],
+      ["1783", "liber", "Ślub", "Szczekarków", "Stanisław Misiak & Antonina Bednarz", "Stanisław * ok. 1746, † 1806"],
+      ["1785", "27 VI", "Urodzenie", "Lubartów", "Paweł Stępiński", "O: Walenty, M: Marianna Sopczanka"],
+      ["1789", "2 III", "Urodzenie", "Baranówka", "Kazimierz Urban", "O: Wojciech Urban, M: Marianna Kanadys"],
+      ["1792", "liber", "Ślub", "Brzeziny", "Dionizy Kubik & Katarzyna Ligęza", "Przodkowie linii Sochów"],
+      ["1802", "8 II", "Ślub", "Lisów", "Jakub Wojtyl & Franciszka Włodarczyk", "Przodkowie Anieli Wojtyl"],
+      ["1806", "30 IX", "Urodzenie", "Lisów", "Michał Wojtyl", "O: Jakub, M: Franciszka Włodarczyk"],
+      ["1806", "11 X", "Urodzenie", "Lisów", "Łukasz Socha", "O: Jan Socha, M: Salomea Międuch"],
+      ["1807", "20 III", "Urodzenie", "Baranówka", "Józef Urban", "O: Kazimierz Urban, M: Katarzyna Pszczoła"],
+      ["1807", "22 XI", "Ślub", "Lisów", "Wojciech Miduch & Marianna Praczyk", "Wieś Lisów"],
+      ["1818", "35", "Ślub", "Lubartów", "Paweł Stępiński & Marianna Juka", "5×pradziadkowie"],
+      ["1819", "53", "Ślub", "Lubartów", "Łukasz Kosiarski & Małgorzata Romańska", "5×pradziadkowie"],
+      ["1824", "14", "Ślub", "Lubartów", "Krzysztof Pytyś & Marianna Tomasiak", "5×pradziadkowie"],
+      ["1826", "5 i 8", "Śluby", "Lubartów", "Łukasz Socha & Katarzyna Kubik / Józef Urban & Marianna Kozak", "Dwa śluby 5×pradziadków w jednym roku!"],
+      ["1832", "25", "Ślub", "Lubartów", "Michał Wojtyl & Wiktoria Miduch", "Wieś Lisów"],
+      ["1846", "44", "Ślub", "Lubartów", "Ludwik Stępiński & Karolina Danielkiewicz", "4×pradziadkowie"],
+      ["1852", "36", "Ślub", "Lubartów", "Michał Urban & Marianna Bordzoł", "4×pradziadkowie"],
+      ["1856", "39", "Ślub", "Lubartów", "Mikołaj Podleśny & Krystyna Pytyś", "4×pradziadkowie"],
+      ["1862", "36 i 53", "Śluby", "Lubartów", "Paweł Wiącek & Franciszka Międuch / Tomasz Kosiarski & Tekla Dziedzic", "4×pradziadkowie z obu skrzydeł!"],
+      ["1863", "187", "Urodzenie", "Lubartów", "Mikołaj Wiącek", "O: Paweł Wiącek, M: Franciszka Międuch"],
+      ["1871", "293", "Urodzenie", "Lubartów", "Szymon Urban", "O: Michał Urban, M: Marianna Bordzoł"],
+      ["1872", "32", "Ślub", "Lubartów", "Józef Wojtyl & Franciszka Rybicka", "4×pradziadkowie"],
+      ["1876", "60", "Ślub", "Lubartów", "Franciszek Socha & Katarzyna Lisek", "4×pradziadkowie"],
+      ["1882", "44", "Ślub", "Lubartów", "Jan Stępiński & Marianna Kosiarska", "3×pradziadkowie (Stępińscy)"],
+      ["1890", "124", "Urodzenie", "Lubartów", "Wacław Stępiński (st.)", "Prapradziadek"],
+      ["1893", "7", "Ślub", "Konopnica", "Wawrzyniec Podleśny & Aleksandra Zienkiewicz", "3×pradziadkowie (Podleśni)"],
+      ["1897", "15", "Ślub", "Lubartów", "Szymon Urban & Katarzyna Socha", "3×pradziadkowie (Urbanowie)"],
+      ["1898", "47", "Urodzenie", "Lubartów", "Wanda Podleśna", "Praprababcia"],
+      ["1900", "56", "Ślub", "Lubartów", "Mikołaj Wiącek & Aniela Wojtyl", "3×pradziadkowie (Wiąckowie)"],
+      ["1905", "48", "Urodzenie", "Lubartów", "Stanisław Wiącek", "Prapradziadek (ojciec prababci Heleny)"],
+      ["1907", "168", "Urodzenie", "Lubartów", "Aniela Urban", "Praprababcia (matka prababci Heleny)"],
+      ["1919", "52", "Ślub", "Lubartów", "Wacław Stępiński & Wanda Podleśna", "Ślub prapradziadków (23.02.1919)"],
+      ["1930", "37", "Ślub", "Lubartów", "Stanisław Wiącek & Aniela Urban", "Ślub prapradziadków – rodziców Heleny i Mieczysława!"],
+      ["1941", "16 i 144", "Zgony", "Lubartów", "Stanisław Wiącek (10.01) & Mikołaj Wiącek", "Tragiczny rok 1941 (grób XVI/192)"]
+    ];
+
+    const graves = [
+      { code: "Grób XX/11", names: "Wacław Stępiński (†1952), Wanda z Podleśnych (†1982), Henryk (†1941), Wacław mł. (†2010)", rel: "Prapradziadkowie (Stępińscy), brat pradziadka i Pradziadek", note: "Główny grobowiec linii Stępińskich." },
+      { code: "Grób XVI/192", names: "Stanisław Wiącek (*1905, †10.01.1941, l. 35) & Aniela z Urbanów Wiącek (*1907, †08.02.1981, l. 74)", rel: "Prapradziadkowie (Wiąckowie) – rodzice prababci Heleny i wuja Mieczysława!", note: "Nowo zidentyfikowany grób rodziców prababci Heli na cmentarzu św. Anny w Lubartowie!" },
+      { code: "Grób X/471", names: "Jan Stępiński (†26.01.1929) & Maria z Kosiarskich (†26.04.1946)", rel: "3×pradziadkowie (rodzice Wacława st.)", note: "Ślub w 1882 r. (akt 44)." },
+      { code: "Grób XVIII/34", names: "Wawrzyniec Podleśny (*1857, †11.05.1929)", rel: "3×pradziadek (ojciec praprababci Wandy)", note: "Gospodarz z Zagród Lubartowskich." },
+      { code: "Grób XXI/113", names: "Mieczysław Wiącek (†2015), Alina (†2016), Stanisław Pytyś (†1938), Janina Twardzisz (†1946)", rel: "Brat prababci Heleny z żoną Aliną oraz dziadkiem i matką Aliny", note: "Stanisław Pytyś był bratankiem 4×prababci Krystyny Podleśnej zd. Pytyś!" },
+      { code: "Grób VIII/117", names: "Jan Wojtyl (†02.06.1967, l. 76) & Józefa z Urbanów (†20.06.1981, l. 77)", rel: "Rodzony brat 3×prababci Anieli Wojtyl (wuj Stanisława Wiącka)", note: "Ślub w 1922 r. (akt 71) w Lubartowie." },
+      { code: "Grób X/438", names: "Tadeusz Stępiński (*1902, †1957) & Stefania z Ozonów (†1986)", rel: "Rodzony młodszy brat Wacława st. z żoną", note: "Ślub w 1927 r. (akt 76)." },
+      { code: "Grób XI/7", names: "Julian Stępiński (*1900, †1976) & Janina (1920–1996)", rel: "Rodzony młodszy brat Wacława st.", note: "Akt ur. 266/1900." },
+      { code: "Grób X/164", names: "Julian Stępiński (1877–1948), Marianna, Helena", rel: "Brat stryjeczny Wacława st. i świadek z 1919 r.", note: "Założyciel spółdzielni 'Jedność' w Lubartowie." }
+    ];
+
+    let currentFilter = 'all';
+
+    function filterLine(line) {
+      currentFilter = line;
+      document.querySelectorAll('.line-btn').forEach(b => {
+        b.className = b.dataset.line === line
+          ? 'line-btn px-3 py-1 rounded-full text-xs font-bold bg-indigo-600 text-white'
+          : 'line-btn px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
+      });
+      renderTree();
+    }
+
+    function renderTree() {
+      const container = document.getElementById('generations-container');
+      const filtered = currentFilter === 'all' ? people : people.filter(p => p.line === currentFilter);
+      const gens = [...new Set(filtered.map(p => p.gen))].sort((a, b) => b - a);
+      container.innerHTML = gens.map(g => {
+        const items = filtered.filter(p => p.gen === g);
+        return `
+          <div>
+            <div class="flex items-center gap-2.5 mb-3 pb-1.5 border-b border-slate-200">
+              <span class="w-7 h-7 rounded-lg bg-indigo-900 text-amber-300 font-extrabold text-xs flex items-center justify-center">${g}</span>
+              <h2 class="text-sm font-bold uppercase tracking-wide text-slate-600">${items[0].genTitle}</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${items.map(p => `
+                <div onclick="selectPerson('${p.id}')" id="card-${p.id}" class="person-card bg-white border-2 border-slate-200 rounded-xl p-4 cursor-pointer card-hover">
+                  <div class="flex justify-between items-start gap-2">
+                    <h3 class="font-bold text-slate-900 text-base leading-snug">${p.name}</h3>
+                    <span class="shrink-0 text-[11px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900">${p.badge}</span>
+                  </div>
+                  <p class="text-xs text-slate-500 mt-1.5">${p.dates}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectPerson(id) {
+      const p = people.find(x => x.id === id);
+      if (!p) return;
+      document.querySelectorAll('.person-card').forEach(c => c.classList.remove('active-card'));
+      const card = document.getElementById('card-' + id);
+      if (card) card.classList.add('active-card');
+      document.getElementById('detail-gen').textContent = 'Pokolenie ' + p.gen;
+      document.getElementById('detail-branch').textContent = p.badge;
+      document.getElementById('detail-name').textContent = p.name;
+      document.getElementById('detail-dates').textContent = p.dates;
+      document.getElementById('detail-body').innerHTML = p.info.map(([k, v]) => `
+        <div class="bg-slate-50 rounded-lg p-3 border border-slate-100">
+          <span class="text-[11px] font-bold uppercase text-slate-400 block">${k}</span>
+          <span class="text-slate-800 font-medium">${v}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderRecords() {
+      const q = (document.getElementById('record-search').value || '').toLowerCase();
+      const rows = records.filter(r => r.join(' ').toLowerCase().includes(q));
+      document.getElementById('records-tbody').innerHTML = rows.map(r => `
+        <tr class="hover:bg-indigo-50/40">
+          <td class="px-5 py-3 font-bold text-indigo-900">${r[0]}</td>
+          <td class="px-5 py-3 font-mono text-xs text-slate-600">${r[1]}</td>
+          <td class="px-5 py-3"><span class="px-2 py-0.5 rounded text-xs font-semibold ${r[2].includes('Ślub')?'bg-amber-100 text-amber-800':r[2]==='Urodzenie'?'bg-emerald-100 text-emerald-800':'bg-slate-200 text-slate-700'}">${r[2]}</span></td>
+          <td class="px-5 py-3 text-slate-700 font-medium">${r[3]}</td>
+          <td class="px-5 py-3 font-bold text-slate-900">${r[4]}</td>
+          <td class="px-5 py-3 text-slate-600 text-xs">${r[5]}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderGraves() {
+      document.getElementById('graves-grid').innerHTML = graves.map(g => `
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-lg bg-slate-900 text-amber-400 font-mono text-xs font-bold">${g.code}</span>
+            <i class="fa-solid fa-cross text-slate-300"></i>
+          </div>
+          <h3 class="font-bold text-slate-900 mt-3 text-base">${g.names}</h3>
+          <p class="text-xs font-bold text-indigo-600 mt-1">${g.rel}</p>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">${g.note}</p>
+        </div>
+      `).join('');
+    }
+
+    function switchTab(tab) {
+      ['tree', 'records', 'graves'].forEach(t => {
+        document.getElementById('view-' + t).classList.toggle('hidden', t !== tab);
+        document.getElementById('tab-' + t).className = t === tab
+          ? 'px-4 py-2.5 text-sm font-bold rounded-t-lg bg-slate-50 text-indigo-950'
+          : 'px-4 py-2.5 text-sm font-semibold rounded-t-lg text-indigo-200 hover:bg-indigo-900/50';
+      });
+    }
+
+    renderTree();
+    renderRecords();
+    renderGraves();
+    selectPerson('P5_Wiac');
+  </script>
+</body>
+</html>
