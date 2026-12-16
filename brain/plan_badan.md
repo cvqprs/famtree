@@ -20,3 +20,10 @@ Pozostały jedynie trzy konkretne pojedyncze skany z XIX wieku (w których indek
 * **Dlaczego warto spojrzeć:** Poda imiona rodziców 3×prababci **Aleksandry Zienkiewicz**.
 * **Link (wymaga darmowego logowania na FamilySearch):**  
   `https://www.familysearch.org/ark:/61903/3:1:939K-RDNQ-J?i=397&wc=M6Z7-3Z9&cc=1867931`
+
+## 4. Świeckie księgi miejskie Przeworska z XVIII wieku (dla rodu Walentego Stępińskiego / Stępki)
+* **Stan metryk kościelnych Przeworska:** Księgi metrykalne parafii pw. Ducha Świętego (Fary) w Przeworsku sprzed **1787 roku** uległy w większości zniszczeniu podczas II wojny światowej w Przemyślu (zindeksowane księgi zaczynają się od 1787 r., gdzie w pobliskim Rozborzu i Studzianie występuje nazwisko *Stępak*).
+* **Zachowane źródła świeckie z lat młodości Walentego (1759–1782):**
+  1. **Archiwum Narodowe w Krakowie** (`sygn. 29/464/0/16/347`): *Księga urzędu wójtowsko-ławniczego miasta Przeworsk z lat 1759–1782*.
+  2. **Archiwum Państwowe w Przemyślu** (`zespół 56/137/0`): *Akta miasta Przeworska*.
+  3. **AGAD w Warszawie** (`sygn. 1/342/0/1/125`): *Inwentarz dóbr przeworskich z 1782 r.* (55 skanów online na *Szukaj w Archiwach*).

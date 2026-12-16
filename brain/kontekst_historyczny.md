@@ -23,9 +23,19 @@ Odnalezienie grobu **`XVI/192`** oraz metryk zgonu z 1941 roku odsłoniło przej
 
 ---
 
-## 3. Rok 1773: Przybycie Walentego Stępińskiego z Przeworska do Lubartowa
+## 3. Rok 1773: Przybycie Walentego Stępińskiego z Przeworska do Lubartowa (Szlak Lubomirskich i Sanguszków)
 
-Najstarszy akt linii ojcowskiej Stępińskich to **akt ślubu nr 995 z dnia 7 listopada 1773 roku** w kościele św. Anny w Lubartowie. **Walenty Stępiński** przybył z **Przeworska** (zagarniętego rok wcześniej w I rozbiorze Polski przez Austrię) do prywatnego miasta książąt Sanguszków, poślubiając **Mariannę Sopczankę** († 1809) i dając początek pokoleniom lubartowskich murarzy i społeczników.
+Najstarszy akt linii ojcowskiej Stępińskich to **akt ślubu nr 995 z dnia 7 listopada 1773 roku** w kościele św. Anny w Lubartowie: kawaler **Walenty Stępiński** z **Przeworska** (ur. ok. 1743–1750) poślubił pannę **Mariannę Sopczankę** (* ok. 1749 – † 28.03.1809 w Lubartowie, lat 60).
+
+Pogłębiona kwerenda archiwalna ujawniła fascynujące szczegóły jego życia:
+* **Szlak magnacki Przeworsk → Lubartów po I rozbiorze Polski:** Walenty nie przybył sam – kilka miesięcy wcześniej (**14.02.1773 r., akt 989**) w Lubartowie ożenił się inny przybysz z Przeworska, Maciej Wilniowski. Oba miasta łączyły więzy rodowe właścicieli: Przeworsk był główną siedzibą **książąt Lubomirskich**, a Lubartów przeszedł wcześniej z rąk Lubomirskich (jako wiano Marianny Lubomirskiej) do książąt **Sanguszków**. Gdy w **1772 r.** Przeworsk odcięła granica zaboru austriackiego, rzemieślnicy z dóbr przeworskich przenosili się za kordon do wolnego jeszcze Lubartowa!
+* **Ewolucja nazwiska (`Stępka` → `Stępkowski` → `Stępiński`) i pięcioro dzieci:** Walenty i Marianna ochrzcili w Lubartowie cztery córki i jednego syna, a zapisy ich chrztów pokazują, jak ukształtowało się nazwisko rodowe (w samym Przeworsku-Farze w 1787 r. w Rozborzu i Studzianie żył pokrewny ród *Stępaków*):
+  1. **Justyna** (* 25.03.1775 – zapisana jako *Stępka*),
+  2. **Franciszka** (* 07.03.1777 – *Stępka*),
+  3. **Antonina** (* 16.06.1779 – *Stępkowska*),
+  4. **Zofia** (* 15.05.1783 – *Stępka*),
+  5. **Paweł** (* 27.06.1785 – jedyny syn, zapisany już na stałe jako **Stępiński**!).
+* **„Sławetny” mieszczanin, cech szewski, dom nr 126 i długowieczność Walentego:** Na oryginalnym skanie drugiego ślubu syna Pawła z dnia **27 października 1818 r. (akt 35)** zapisano: *„Stawił się **Sławetny Paweł Stępiński** wdowiec (...) lat 34, **Walentego Stępińskiego żyjącego w Lubartowie** i Maryanny iuż dawno nieżyiącey, **w Assystencyi oyca i Krewnych**”*. Staropolski tytuł *„Sławetny”* potwierdza pełne prawa mieszczańskie w Lubartowie. Syn Paweł (1785–1837, zm. 02.01.1837 akt 4) był z zawodu **mistrzem szewskim (`szewc`)** i mieszkał w Lubartowie w **domu nr 126** (dopiero jego potomkowie przeszli do cechu murarskiego!). Sam Walenty żył w Lubartowie jeszcze jesienią 1818 r. (mając ok. 70–75 lat) i nie figuruje w spisach zmarłych Lubartowa aż do 1828 r. – prawdopodobnie pod koniec życia zamieszkał u jednej ze swoich czterech zamężnych córek w sąsiedniej parafii.
 
 ---
 
