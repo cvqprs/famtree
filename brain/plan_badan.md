@@ -1,20 +1,17 @@
-# Plan Dalszych Badań (Ostatnie 3 Skanowe Drobiazgi Weryfikacyjne)
+# Plan Dalszych Badań (Zaktualizowany po Odczycie Skanów z XIX i XX w.)
 
-Obie główne połowy Twojego drzewa (pradziadka **Wacława Stępińskiego** i prababci **Heleny z d. Wiącek**) zostały już w pełni zrekonstruowane aż do **połowy XVIII wieku (10 pokoleń, ponad 70 udokumentowanych metryk i 9 grobów rodzinnych w Lubartowie)**.
+Skan nr 1 (`1862/36` – Paweł Wiącek i Franciszka Międuch), skan nr 2 (`1876/60` – Franciszek Socha i Katarzyna Lisek) oraz skan `1856/39` (Mikołaj Podleśny i Krystyna Pytyś) **zostały już w pełni odczytane bezpośrednio z oryginałów na Szukaj w Archiwach!**
 
-Pozostały jedynie trzy konkretne pojedyncze skany z XIX wieku (w których indeksy internetowe nie miały przepisanych rubryk z rodzicami), które możesz w wolnej chwili podejrzeć bezpośrednio w swojej przeglądarce:
+### Co właśnie odblokowały odczytane skany:
+* **Mikołaj Podleśny (* ok. 1832 we wsi Niemce):** syn **Jana Podleśnego i Marianny ze Zdunków** (ślub w par. Rudno 1827, akt 15).
+* **Paweł Wiącek (* ok. 1833 we wsi Brzeziny):** syn **Macieja Wiącka** (syna Feliksa Wiącka i Marianny Michoń) oraz **Franciszki z Kuberów**; panna młoda **Franciszka Międuch** (z Brzezin) była córką **Wojciecha Międucha i Anastazji z Cieniuchów**.
+* **Katarzyna Lisek (* ok. 1851 w Baranówce):** córka **Franciszka i Magdaleny Lisków** (4. żona 45-letniego wdowca Franciszka Sochy!).
+* **Aniela Wojtyl (* ok. 1875 w Lisowie, 2. żona Mikołaja Wiącka):** na oryginalnym skanie `1900/56` córka **Franciszka Wojtyla i Agaty z Kloców**, rodzona siostra 1. żony Mikołaja (Zofii Wojtyl) – ślub za **dyspensą Biskupa Lubelskiego nr 2480 z 21.02.1900 r.**!
+* **Dokładne urodziny ze skanów:** Wacław Stępiński st. (* **23.04.1890 o 00:00–01:00 w nocy**), Wanda Podleśna (* **17.02.1898 o 02:00 w nocy na Zagrodach**; jej matka Aleksandra Zienkiewicz miała 28 lat, czyli ur. **1869/1870**!), Stanisław Wiącek (* **15.02.1905 o 18:00 w Lisowie**), Aniela Urban (* **22.04.1907 o 03:00 w nocy w Lisowie**).
 
 ---
 
-## 1. Skan ślubu Pawła Wiącka i Franciszki Międuch (Lubartów 1862 r., akt 36)
-* **Dlaczego warto spojrzeć:** W indeksie Lubgens dla rocznika 1862 nie przepisano imion rodziców nowożeńców. Odczytanie tego jednego skanu potwierdzi na 100%, czy ojcem Pawła Wiącka był Maciej Wiącek (syn Feliksa i Marianny Michoń), i połączy go bezpośrednio z XVIII-wiecznymi Wiąckami z Lisowa!
-* **Bezpośredni link do skanu na Szukaj w Archiwach:**  
-  `https://szukajwarchiwach.gov.pl/skan/-/skan/338104c3d77d04e94066622004d2ff29d97c62a301e0fbb50bf06e5cd78ccb12`
-
-## 2. Skan ślubu Franciszka Sochy i Katarzyny Lisek (Lubartów 1876 r., akt 60)
-* **Dlaczego warto spojrzeć:** W indeksie brakuje imion rodziców panny młodej **Katarzyny Lisek** (4×prababci ze strony prababci Heleny). Akt jest po rosyjsku – wystarczy wrzucić tutaj zrzut ekranu, a od razu go przetłumaczę!
-* **Bezpośredni link do skanu na Szukaj w Archiwach:**  
-  `https://szukajwarchiwach.gov.pl/skan/-/skan/a4a899d90cc5012563d7a1de8a4694e2815f82d12a20970d06d210a302eb96ce`
+### Ostatnie otwarte tropy zewnętrzne:
 
 ## 3. Skan ślubu Wawrzyńca Podleśnego i Aleksandry Zienkiewicz (Konopnica 1893 r., akt 7)
 * **Dlaczego warto spojrzeć:** Poda imiona rodziców 3×prababci **Aleksandry Zienkiewicz**.
