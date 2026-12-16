@@ -168,11 +168,13 @@
 1 NAME Mikolaj /Podlesny/
 1 SEX M
 1 BIRT
-2 DATE ABT 1831
+2 DATE ABT 1832
+2 PLAC Niemce, Polska
 1 DEAT
 2 DATE 1898
 2 PLAC Lubartow, Polska
 1 FAMS @F8@
+1 FAMC @F39@
 0 @I16@ INDI
 1 NAME Krystyna /Pytys/
 1 SEX F
@@ -379,7 +381,7 @@
 1 SEX M
 1 BIRT
 2 DATE 1863
-2 PLAC Lubartow, Polska
+2 PLAC Wola Lisowska, Polska
 2 NOTE Akt nr 187/1863
 1 DEAT
 2 DATE 1941
@@ -391,9 +393,8 @@
 1 NAME Aniela /Wojtyl/
 1 SEX F
 1 BIRT
-2 DATE 1882
-2 PLAC Lubartow, Polska
-2 NOTE Akt nr 69/1882
+2 DATE ABT 1875
+2 PLAC Lisow, Polska
 1 FAMS @F21@
 1 FAMC @F24@
 0 @I44@ INDI
@@ -417,29 +418,26 @@
 0 @I46@ INDI
 1 NAME Pawel /Wiancek/
 1 SEX M
+1 BIRT
+2 DATE ABT 1833
+2 PLAC Brzeziny, Polska
 1 FAMS @F23@
+1 FAMC @F40@
 0 @I47@ INDI
 1 NAME Franciszka /Mieduch/
 1 SEX F
+1 BIRT
+2 PLAC Brzeziny, Polska
 1 FAMS @F23@
+1 FAMC @F41@
 0 @I48@ INDI
-1 NAME Jozef /Wojtyl/
+1 NAME Franciszek /Wojtyl/
 1 SEX M
-1 BIRT
-2 DATE 1837
-2 PLAC Lubartow, Polska
-2 NOTE Akt nr 37/1837
 1 FAMS @F24@
-1 FAMC @F27@
 0 @I49@ INDI
-1 NAME Franciszka /Rybicka/
+1 NAME Agata /Kloc/
 1 SEX F
-1 BIRT
-2 DATE 1855
-2 PLAC Lubartow, Polska
-2 NOTE Akt nr 84/1855
 1 FAMS @F24@
-1 FAMC @F28@
 0 @I50@ INDI
 1 NAME Michal /Urban/
 1 SEX M
@@ -470,7 +468,11 @@
 0 @I53@ INDI
 1 NAME Katarzyna /Lisek/
 1 SEX F
+1 BIRT
+2 DATE ABT 1851
+2 PLAC Baranowka, Polska
 1 FAMS @F26@
+1 FAMC @F42@
 0 @I54@ INDI
 1 NAME Michal /Wojtyl/
 1 SEX M
@@ -637,6 +639,38 @@
 1 NAME Katarzyna /Ligeza/
 1 SEX F
 1 FAMS @F38@
+0 @I78@ INDI
+1 NAME Jan /Podlesny/
+1 SEX M
+1 FAMS @F39@
+0 @I79@ INDI
+1 NAME Marianna /Zdunek/
+1 SEX F
+1 FAMS @F39@
+0 @I80@ INDI
+1 NAME Maciej /Wiancek/
+1 SEX M
+1 FAMS @F40@
+0 @I81@ INDI
+1 NAME Franciszka /Kubera/
+1 SEX F
+1 FAMS @F40@
+0 @I82@ INDI
+1 NAME Wojciech /Mieduch/
+1 SEX M
+1 FAMS @F41@
+0 @I83@ INDI
+1 NAME Anastazja /Cieniuch/
+1 SEX F
+1 FAMS @F41@
+0 @I84@ INDI
+1 NAME Franciszek /Lisek/
+1 SEX M
+1 FAMS @F42@
+0 @I85@ INDI
+1 NAME Magdalena /Lisek/
+1 SEX F
+1 FAMS @F42@
 0 @F2@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -888,4 +922,23 @@
 2 DATE 1792
 2 PLAC Brzeziny, Polska
 1 CHIL @I63@
+0 @F39@ FAM
+1 HUSB @I78@
+1 WIFE @I79@
+1 MARR
+2 DATE 1827
+2 PLAC Rudno, Polska
+1 CHIL @I15@
+0 @F40@ FAM
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I46@
+0 @F41@ FAM
+1 HUSB @I82@
+1 WIFE @I83@
+1 CHIL @I47@
+0 @F42@ FAM
+1 HUSB @I84@
+1 WIFE @I85@
+1 CHIL @I53@
 0 TRLR

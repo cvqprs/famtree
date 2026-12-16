@@ -73,10 +73,10 @@ flowchart TD
 ---
 
 ### Pokolenie VI (3×pradziadkowie ze strony Heleny)
-1. **Mikołaj Wiącek** (* **1863, akt 187**, Lubartów – † **1941, akt 144**, Lubartów)
-   * Ojciec aż **13 dzieci** z dwóch małżeństw!
-     * *1. ślub (1882, akt 22):* Zofia Wojtyl (córka Wojciecha i Marianny Machaj) – 9 dzieci (1883–1897).
-     * **2. ślub (1900, akt 56):** **Aniela Wojtyl** (* **1882, akt 69**, Lubartów) – 4 dzieci: **Leon** (*1902/447), **Stanisław** (*1905/48 – Twój prapradziadek!), **Julia** (*1908/295) oraz **Julian** (*1911/125).
+1. **Mikołaj Wiącek** (* **1863, akt 187 w Woli Lisowskiej** – † **1941, akt 144**, Lubartów)
+   * Ojciec aż **13 dzieci** z dwóch małżeństw z rodzonymi siostrami!
+     * *1. ślub (1882, akt 22):* Zofia Wojtyl († 1899, akt 113) – 9 dzieci (1883–1897, w tym bliźnięta Paweł i Józef w 1896 r.).
+     * **2. ślub (2 maja 1900 r., akt 56, Lisów – za dyspensą Biskupa Lubelskiego nr 2480!):** **Aniela Wojtyl** (* ok. **1875 w Lisowie**, córka **Franciszka Wojtyla i Agaty z Kloców**, rodzona młodsza siostra Zofii!) – 4 dzieci: **Leon** (*1902/447), **Stanisław** (*15.02.1905 o godz. 18:00 w Lisowie, akt 48 – Twój prapradziadek!), **Julia** (*1908/295) oraz **Julian** (*1911/125).
    * Mikołaj zmarł w tym samym tragicznym **1941 roku** co jego syn Stanisław!
 2. **Szymon Urban** (* **1871, akt 293**, Lubartów) + **Katarzyna Socha** (* **1878, akt 57**, Lubartów)
    * **Ślub:** **1897 r., akt nr 15** w Lubartowie.
@@ -85,14 +85,13 @@ flowchart TD
 ---
 
 ### Pokolenie VII (4×pradziadkowie ze strony Heleny)
-1. **Paweł Wiącek** († 1896, akt 36?) + **Franciszka Międuch / Miduch** († 1866, akt 6?)
-   * **Ślub:** **1862 r., akt nr 36** w Lubartowie. *(Najprawdopodobniej Paweł był synem Macieja Wiącka i Agaty/Rozalii Malesy, wnukiem Feliksa Wiącka i Marianny Michoń – patrz link do skanu 1862/36 w `plan_badan.md`).*
-2. **Józef Wojtyl** (* **1837, akt 37**, Lubartów) + **Franciszka Rybicka** (* **1855, akt 84**, Lubartów)
-   * **Ślub:** **1872 r., akt nr 32** w Lubartowie.
+1. **Paweł Wiącek** (* ok. 1833 we wsi Brzeziny, syn **Macieja Wiącka i Franciszki z Kuberów**, wnuk **Feliksa Wiącka i Marianny Michoń**) + **Franciszka Międuch / Miduch** (z Brzezin, córka **Wojciecha Międucha i Anastazji z Cieniuchów**)
+   * **Ślub:** **październik 1862 r., akt nr 36** (Brzeziny / Lubartów).
+2. **Franciszek Wojtyl** + **Agata z domu Kloc** (gospodarze we wsi Lisów – rodzice sióstr Zofii i Anieli Wojtyl!).
 3. **Michał Urban** (* **1833, akt 125**, Lubartów) + **Marianna Bordzoł / Bardzoł** (* **1835, akt 161**, Lubartów)
    * **Ślub:** **1852 r., akt nr 36** w Lubartowie.
-4. **Franciszek Socha** (* **1833, akt 132**, Lubartów) + **Katarzyna Lisek**
-   * **Ślub:** **1876 r., akt nr 60** w Lubartowie.
+4. **Franciszek Socha** (* **1833, akt 132 w Lisowie** – potrójny wdowiec po ślubach w 1851, 1856 i 1862 r.!) + **Katarzyna Lisek** (* ok. **1851 w Baranówce**, córka **Franciszka i Magdaleny Lisków**)
+   * **Ślub:** **20 listopada 1876 r., akt nr 60** (Baranówka / Lubartów).
 
 ---
 
