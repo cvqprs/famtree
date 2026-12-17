@@ -8,6 +8,11 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 
 | Rok | Akt / Data | Typ | Parafia / Wieś | Osoby główne | Rodzice / Szczegóły z metryki |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1725** | ks. `35/43/0/1/5` skan 6 (4 I) | KW | **Lewartów** | **Matyas Danielkowicz & Jagnieszka** | Sprzedaż własnego folwarku w Lewartowie za 140 złp |
+| **1725** | ks. `35/43/0/1/5` skany 10–15 | KW | **Lewartów** | **Burmistrz Józef Danielkowic (+ Stanisław Danielkowic 1727)** | Józef Burmistrzem Kwartalnym i Rajcą; Stanisław z synami Matyaszem i Ignacym |
+| **1744** | ks. `35/43/0/1/5` skan 170 (8 IV) | KW | Lubartów | **Ławnik Jakub Dziedzic + Kazimierz, Paweł i Franciszek Kosiarscy** | Jakub Dziedzic ławnikiem sądu; Kazimierz Kosiarski z 1. żoną Nastazją kupuje ogród |
+| **1752** | ks. `35/43/0/1/5` skan 245 (11 IV) | KW | Lubartów | **Stanisław Wielicki (żołnierz) & Agnieszka** | Zakup domu za 84 złp (prawdopodobni rodzice 6×prababci Agnieszki Wielickiej) |
+| **1752** | ks. `35/43/0/1/5` skan 252 (22 VIII) | KW | Lubartów | **Sławetny Kazimierz Kosiarski — Burmistrz** | Urzędujący Burmistrz Miasta Lubartowa |
 | **1754** | 30 VII | U | Łucka | **Wawrzyniec Romański** | O: Józef Romański, M: Marianna |
 | **1755** | ks. `35/43/0/1/7` skan 4 | KW | Lubartów | **Kazimierz Kosiarski & Zofia** | Pierwszy wpis w księdze wieczystej Lubartowa (1755–1780) |
 | **1764** | 634 (12 II) | M | Lubartów | **Szymon Kosiarski & Agnieszka Wielicka** | 6×pradziadkowie – rodzice Wójta Łukasza Kosiarskiego |
@@ -31,6 +36,8 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | **1809** | ks. `35/43/0/1/8` skan 317 | KW | Lubartów | **Łukasz Kosiarski (Wójt) & Jan Danielkiewicz (Burmistrz)** | **Własnoręczne podpisy z 16.01 i 25.02.1809 r.** |
 | **1809** | ks. `35/43/0/1/8` skan 318 | KW | Lubartów | **Tomasz Jukowski → Leon Klepaczyński (8 II 1809)** | Sprzedaż chałupki przy ul. Browarnej za 225 złp |
 | **1809** | ks. `35/43/0/1/8` nr 27 i 30 | KW | Lubartów | **Sławetny Łukasz Kosiarski Wójt & 1. żona Rozalia** | Zakup placu (21.03.1809) i łączki za 66 złp (19.04.1809) |
+| **1809** | ks. `35/43/0/1/9` skan 135 (15 X) | KW | Lubartów | **Łukasz Kosiarski Wójt & Kazimierz Danielkiewicz Landwójt** | Wspólne podpisy Wójta i Landwójta Lubartowa |
+| **1810** | ks. `35/43/0/1/10` skan 74 (27 I) | KW | Lubartów | **Sławetny Łukasz Kosiarski Wójt & Rozalia (+ Wójt Jan Kosiarski 1811)** | Zakup ogrodu warzywnego + spis pospólstwa przy wyborach cechu szewskiego (skany 85–90) |
 | **1812** | 27 | U | Lisów | **Wiktoria Miduch** | O: Wojciech Miduch, M: Marianna Praczyk |
 | **1818** | 35 | M | Lubartów | **Paweł Stępiński & Marianna Juka** | On l. 34 wdowiec, Ona l. 33 (c. Mateusza i Franciszki) |
 | **1819** | 53 | M | Lubartów | **Łukasz Kosiarski & Małgorzata Romańska** | On l. 42 wdowiec, Ona l. 18 |
