@@ -1,8 +1,8 @@
 0 HEAD
 1 SOUR GENEALOGIA_LUBARTOW
-2 VERS 3.0
-2 NAME Pelne Drzewo 10 Pokolen: Stepinscy, Podlesni, Wiackowie i Urbanowie (1746-2026)
-1 DATE 26 NOV 2026
+2 VERS 4.0
+2 NAME Pelne Drzewo 12 Pokolen: Stepinscy, Podlesni, Danielkiewiczowie, Kosiarscy, Wiackowie i Urbanowie (1676-2026)
+1 DATE 17 DEC 2026
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -209,25 +209,36 @@
 0 @I19@ INDI
 1 NAME Franciszek /Danielkiewicz/
 1 SEX M
-1 DEAT
-2 DATE 1842
+1 OCCU mularz
+1 BIRT
+2 DATE 8 SEP 1801
 2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 26 JUN 1842
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 75/1842
 1 FAMS @F10@
+1 FAMC @F43@
 0 @I20@ INDI
 1 NAME Katarzyna /Zmyslowska/
 1 SEX F
+1 DEAT
+2 DATE 1845
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 119/1845
 1 FAMS @F10@
 0 @I21@ INDI
 1 NAME Lukasz /Kosiarski/
 1 SEX M
-1 OCCU Wojt Miasta Lubartowa (1809)
+1 OCCU Wojt Miasta Lubartowa (1809-1810)
 1 BIRT
 2 DATE 14 OCT 1776
 2 PLAC Lubartow, Polska
 1 DEAT
 2 DATE 1841
 2 PLAC Lubartow, Polska
-2 NOTE Wlasnoreczny podpis z 16.01.1809 (35/43/0/1/8 skan 317): Lukasz Kosiarski Wuit miasta Lubartowa; 1. zona Rozalia (zakupy ziemi 21.03 i 19.04.1809)
+2 NOTE Akt nr 13/1841; wlasnoreczny podpis z 16.01.1809 (35/43/0/1/8 skan 317): Lukasz Kosiarski Wuit miasta Lubartowa
+1 FAMS @F49@
 1 FAMS @F11@
 1 FAMC @F15@
 0 @I22@ INDI
@@ -286,17 +297,26 @@
 0 @I29@ INDI
 1 NAME Szymon /Kosiarski/
 1 SEX M
+1 BIRT
+2 DATE ABT 1738
 1 DEAT
-2 DATE 1820
+2 DATE 23 JUL 1820
 2 PLAC Lubartow, Polska
+2 NOTE Akt nr 106/1820, dom nr 326, zyl lat 82
 1 FAMS @F15@
 0 @I30@ INDI
 1 NAME Agnieszka /Wielicka/
 1 SEX F
-1 DEAT
-2 DATE 1816
+1 BIRT
+2 DATE 1745
 2 PLAC Lubartow, Polska
+2 NOTE Akt chrztu nr 2162/1745 (Agnieszka Bielicka)
+1 DEAT
+2 DATE 10 FEB 1816
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 5/1816, dom nr 393, lat 67
 1 FAMS @F15@
+1 FAMC @F48@
 0 @I31@ INDI
 1 NAME Wawrzyniec /Romanski/
 1 SEX M
@@ -339,7 +359,7 @@
 1 SEX M
 1 FAMS @F19@
 0 @I38@ INDI
-1 NAME Marianna /Romanska/
+1 NAME Marianna /Krupa/
 1 SEX F
 1 FAMS @F19@
 0 @I39@ INDI
@@ -673,6 +693,106 @@
 1 NAME Magdalena /Lisek/
 1 SEX F
 1 FAMS @F42@
+0 @I86@ INDI
+1 NAME Jan /Danielkiewicz/
+1 SEX M
+1 OCCU mularz i Burmistrz Kwartalny Miasta Lubartowa (1809-1810)
+1 BIRT
+2 DATE 27 JUN 1780
+2 PLAC Lubartow, Polska
+1 DEAT
+2 DATE 23 MAY 1838
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 58/1838
+1 FAMS @F43@
+1 FAMC @F45@
+0 @I87@ INDI
+1 NAME Krystyna /Kowacz/
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1782
+2 PLAC Lubartow, Polska
+1 FAMS @F43@
+1 FAMC @F44@
+0 @I88@ INDI
+1 NAME Wojciech /Kowacz/
+1 SEX M
+1 FAMS @F44@
+0 @I89@ INDI
+1 NAME Rozalia /Charezinska/
+1 SEX F
+1 FAMS @F44@
+0 @I90@ INDI
+1 NAME Piotr /Danielkiewicz/
+1 SEX M
+1 OCCU Landwojt Miasta Lubartowa (1773-1774)
+1 BIRT
+2 DATE 1731
+2 PLAC Lewartow, Polska
+2 NOTE Akt nr 107/1731 (Piotr Danilek)
+1 DEAT
+2 DATE 24 OCT 1797
+2 PLAC Lubartow, Polska
+1 FAMS @F45@
+1 FAMC @F46@
+0 @I91@ INDI
+1 NAME Katarzyna /Lisek/
+1 SEX F
+1 BIRT
+2 DATE ABT 1735
+1 DEAT
+2 DATE 16 APR 1805
+2 PLAC Lubartow, Polska
+1 FAMS @F45@
+0 @I92@ INDI
+1 NAME Ignacy /Danielkiewicz/
+1 SEX M
+1 BIRT
+2 DATE 1687
+2 PLAC Lewartow, Polska
+1 DEAT
+2 DATE 1763
+2 PLAC Lubartow, Polska
+1 FAMS @F46@
+1 FAMC @F47@
+0 @I93@ INDI
+1 NAME Jadwiga /Magierka/
+1 SEX F
+1 FAMS @F46@
+0 @I94@ INDI
+1 NAME Stanislaw /Danielkiewicz/
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+1 DEAT
+2 DATE 1731
+2 PLAC Lewartow, Polska
+2 NOTE Akt nr 477/1731
+1 FAMS @F47@
+0 @I95@ INDI
+1 NAME Zofia /Moskal/
+1 SEX F
+1 FAMS @F47@
+0 @I96@ INDI
+1 NAME Stanislaw /Wielicki/
+1 SEX M
+1 OCCU zolnierz
+1 NOTE Zakup domu w Lubartowie 11.04.1752 (35/43/0/1/5 skan 245)
+1 FAMS @F48@
+0 @I97@ INDI
+1 NAME Agnieszka /Wielicka/
+1 SEX F
+1 FAMS @F48@
+0 @I98@ INDI
+1 NAME Rozalia /Borzecka/
+1 SEX F
+1 BIRT
+2 DATE ABT 1782
+1 DEAT
+2 DATE 2 AUG 1819
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 100/1819, dom nr 281, lat 37 (1. zona Wojta Lukasza Kosiarskiego)
+1 FAMS @F49@
 0 @F2@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -732,6 +852,10 @@
 0 @F10@ FAM
 1 HUSB @I19@
 1 WIFE @I20@
+1 MARR
+2 DATE 1823
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 54/1823
 1 CHIL @I12@
 0 @F11@ FAM
 1 HUSB @I21@
@@ -943,4 +1067,48 @@
 1 HUSB @I84@
 1 WIFE @I85@
 1 CHIL @I53@
+0 @F43@ FAM
+1 HUSB @I86@
+1 WIFE @I87@
+1 MARR
+2 DATE 18 FEB 1800
+2 PLAC Lubartow, Polska
+1 CHIL @I19@
+0 @F44@ FAM
+1 HUSB @I88@
+1 WIFE @I89@
+1 CHIL @I87@
+0 @F45@ FAM
+1 HUSB @I90@
+1 WIFE @I91@
+1 MARR
+2 DATE 19 FEB 1764
+2 PLAC Lubartow, Polska
+2 NOTE Akt nr 640/1764
+1 CHIL @I86@
+0 @F46@ FAM
+1 HUSB @I92@
+1 WIFE @I93@
+1 MARR
+2 DATE 19 FEB 1713
+2 PLAC Lewartow, Polska
+1 CHIL @I90@
+0 @F47@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
+1 MARR
+2 DATE 1676
+2 PLAC Lewartow, Polska
+2 NOTE Akt nr 319/1676
+1 CHIL @I92@
+0 @F48@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I30@
+0 @F49@ FAM
+1 HUSB @I21@
+1 WIFE @I98@
+1 MARR
+2 DATE 1796
+2 PLAC Lubartow, Polska
 0 TRLR

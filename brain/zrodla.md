@@ -1,6 +1,6 @@
-# Pamięć Źródłowa: Katalog Metryk (1754–1941) i Mapa 9 Grobów w Lubartowie
+# Pamięć Źródłowa: Katalog Metryk (1641–1941) i Mapa 12 Grobów w Lubartowie
 
-Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława Stępińskiego** i prababci **Heleny z d. Wiącek**) zweryfikowanych w bazie **Lubgens (`regestry.lubgens.eu`)**, zasobie **AP Lublin (`35/1856/0`)** oraz ewidencji **Cmentarza św. Anny w Lubartowie (`lubartow.mapycmentarzy.pl`)**.
+Kompletny wykaz aktów metrykalnych oraz ksiąg miejskich obu połów drzewa (pradziadka **Wacława Stępińskiego** i prababci **Heleny z d. Wiącek**) zweryfikowanych w bazie **Lubgens (`regestry.lubgens.eu`)**, zasobie **AP Lublin (`35/1856/0`, `35/43/0/1`)** oraz ewidencji **Cmentarza św. Anny w Lubartowie (`lubartow.mapycmentarzy.pl`)**.
 
 ---
 
@@ -8,25 +8,38 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 
 | Rok | Akt / Data | Typ | Parafia / Wieś | Osoby główne | Rodzice / Szczegóły z metryki |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1641** | ks. `35/43/0/1/2` skan 280 (8 II, s. 552) | KW | **Lewartów** | **Wojciech Juka** | Wymieniony 3× w najstarszej zachowanej księdze miejskiej Lewartowa (trop rodu Juków / Jukowskich!) |
+| **1664–1679** | 21, 297, 321 (Lubgens) | M / U | **Lewartów / Brzeziny / Serocko** | **Dziedzic (1664), Urbanik (1665), Kubik (1667/1679 Brzeziny), Wiączak/Wiącek (1675 Serocko), Socha (1676)** | Najstarsze poświadczenia XVII-wiecznych rodów drzewa przed luką ksiąg |
+| **1676** | **319** (Lubgens) | M | **Lewartów (Lubartów)** | **Stanisław Danielkiewicz & Zofia Moskal** | **9×pradziadkowie (XII pokolenie — 350 lat wstecz!)**; Stanisław *ok. 1650, †1731/477 |
+| **1687** | księga par. (Lubgens) | U | **Lewartów (Lubartów)** | **Ignacy Danielkiewicz** | **O: Stanisław Danielkiewicz, M: Zofia Moskal** (8×pradziadek, †1763) |
+| **1709–1753** | 204, 274, 194 (Lubgens) | U / M | **Lubartów** | **Anna Stępkowska (1709), Józef Stępiński × Kat. Sibicowska (28.01.1725), Marianna Stępińska (1732/1753)** | Wcześniejsi *Stępińscy / Stępkowscy* w Lubartowie (krewni przed przybyciem Walentego w 1773 r.) |
+| **1713** | 19 II (Lubgens) | M | **Lewartów (Lubartów)** | **Ignacy Danielkiewicz & Jadwiga Magierka** | **8×pradziadkowie** (rodzice Landwójta Piotra) |
 | **1725** | ks. `35/43/0/1/5` skan 6 (4 I) | KW | **Lewartów** | **Matyas Danielkowicz & Jagnieszka** | Sprzedaż własnego folwarku w Lewartowie za 140 złp |
-| **1725** | ks. `35/43/0/1/5` skany 10–15 | KW | **Lewartów** | **Burmistrz Józef Danielkowic (+ Stanisław Danielkowic 1727)** | Józef Burmistrzem Kwartalnym i Rajcą; Stanisław z synami Matyaszem i Ignacym |
+| **1725** | ks. `35/43/0/1/5` skany 10–15 | KW | **Lewartów** | **Burmistrz Józef Danielkowic (+ Stanisław z synami Matyaszem i Ignacym 1727)** | Józef Burmistrzem Kwartalnym i Rajcą; 20.04.1727 występuje 8×pradziadek Ignacy |
+| **1731** | **107** (Lubgens) | U | **Lewartów (Lubartów)** | **Piotr Danielkiewicz (`Danilek`)** | **O: Ignacy Danielkiewicz, M: Jadwiga Magierka** (7×pradziadek, **Landwójt 1773–1774**, †24.10.1797) |
 | **1744** | ks. `35/43/0/1/5` skan 170 (8 IV) | KW | Lubartów | **Ławnik Jakub Dziedzic + Kazimierz, Paweł i Franciszek Kosiarscy** | Jakub Dziedzic ławnikiem sądu; Kazimierz Kosiarski z 1. żoną Nastazją kupuje ogród |
-| **1752** | ks. `35/43/0/1/5` skan 245 (11 IV) | KW | Lubartów | **Stanisław Wielicki (żołnierz) & Agnieszka** | Zakup domu za 84 złp (prawdopodobni rodzice 6×prababci Agnieszki Wielickiej) |
+| **1745** | **2162** (Lubgens) | U | Lubartów | **Agnieszka Wielicka (`Bielicka`)** | **O: Stanisław Wielicki (żołnierz), M: Agnieszka** (6×prababcia — matka Wójta Łukasza!) |
+| **1747–1754** | księga par. (Lubgens) | U | Łucka / Młyn Tama | **Jan (*1747) i Wawrzyniec (*30.07.1754) Romańscy** | **O: Józef Romański, M: Marianna z d. Krupa** (7×pradziadkowie) |
+| **1750** | 25 II (Lubgens) | U | **Nasutów (par. Krasienin)** | **Marianna Sopel** | O: Stanisław Sopel, M: Katarzyna (silny trop 6×prababci Marianny Sopczanki, †28.03.1809 l. 60) |
+| **1752** | ks. `35/43/0/1/5` skan 245 (11 IV) | KW | Lubartów | **Stanisław Wielicki (żołnierz) & Agnieszka** | Zakup domu za 84 złp (potwierdzeni **7×pradziadkowie** — rodzice Agnieszki *1745) |
 | **1752** | ks. `35/43/0/1/5` skan 252 (22 VIII) | KW | Lubartów | **Sławetny Kazimierz Kosiarski — Burmistrz** | Urzędujący Burmistrz Miasta Lubartowa |
-| **1754** | 30 VII | U | Łucka | **Wawrzyniec Romański** | O: Józef Romański, M: Marianna |
 | **1755** | ks. `35/43/0/1/7` skan 4 | KW | Lubartów | **Kazimierz Kosiarski & Zofia** | Pierwszy wpis w księdze wieczystej Lubartowa (1755–1780) |
 | **1764** | 634 (12 II) | M | Lubartów | **Szymon Kosiarski & Agnieszka Wielicka** | 6×pradziadkowie – rodzice Wójta Łukasza Kosiarskiego |
+| **1764** | 640 (19 II) | M | Lubartów | **Piotr Danielkiewicz & Katarzyna Lisek** | **7×pradziadkowie** — rodzice Burmistrza i mularza Jana Danielkiewicza (*1780) |
 | **1764** | 16 X | U | Brzeziny | **Dionizy (Dominik) Kubik** | O: Maciej Kubik, M: Marianna |
 | **1773** | ks. `35/43/0/1/7` skan 348 | KW | Lubartów | **Piotr Danielkiewicz (Landwójt) & Jan Józef Kosiarski (Pisarz Miejski)** | Urzędnicy Magistratu Lubartowa (1773–1808) |
 | **1773** | 995 (7 XI) | M | Lubartów | **Walenty Stępiński & Marianna Sopczanka** | **On: z Przeworska**, Ona: panna |
-| **1776** | 14 X | U | Lubartów | **Łukasz Kosiarski** | O: Szymon Kosiarski, M: Agnieszka |
+| **1776** | 14 X | U | Lubartów | **Łukasz Kosiarski** | O: Szymon Kosiarski, M: Agnieszka Wielicka |
 | **1779** | 23 V | U | Leszkowice | **Franciszka Włodarczyk** | O: Bartłomiej Włodarczyk, M: Marianna |
+| **1780** | 27 VI | U | Lubartów | **Jan Danielkiewicz** (`Danmtkowicz`) | **O: Piotr Danielkiewicz, M: Katarzyna Lisek** (**mularz i Burmistrz Kwartalny 1809–1810**) |
 | **1783** | liber | M | Szczekarków | **Stanisław Misiak & Antonina Bednarz** | Stanisław ur. ok. 1746, zm. 26.07.1806 (lat 60) |
 | **1784** | liber | M | Łucka | **Wawrzyniec Romański & Marianna Greguła** | Wieś Łucka |
 | **1785** | 27 VI | U | Lubartów | **Paweł Stępiński** | O: Walenty Stępiński, M: Marianna Sopczanka |
 | **1787** | 27 III | U | Baranówka | **Wojciech Kozak** | O: Szymon Kozak, M: Jadwiga |
 | **1789** | 2 III | U | Baranówka | **Kazimierz Urban** | O: Wojciech Urban, M: Marianna Kanadys |
 | **1792** | liber | M | Brzeziny | **Dionizy Kubik & Katarzyna Ligęza** | Rodzice Katarzyny Sochy zd. Kubik |
+| **1800** | 18 II | M | Lubartów | **Jan Danielkiewicz & Krystyna Kowacz** | On l. 20, Ona *15.09.1782 (c. Wojciecha i Rozalii Charęzińskiej) |
+| **1801** | 8 IX | U | Lubartów | **Franciszek Danielkiewicz** | **O: Jan Danielkiewicz, M: Krystyna Kowacz** (**5×pradziadek, mularz**, †26.06.1842/75) |
 | **1802** | 8 II | M | Lisów | **Jakub Wojtyl & Franciszka Włodarczyk** | On lat 22, Ona lat 19 |
 | **1803** | 31 I | M | Baranówka | **Wojciech Kozak & Katarzyna Mazurek** | On lat 17, Ona lat 15 |
 | **1806** | 30 IX | U | Lisów | **Michał Wojtyl** | O: Jakub Wojtyl, M: Franciszka Włodarczyk |
@@ -39,9 +52,13 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | **1809** | ks. `35/43/0/1/9` skan 135 (15 X) | KW | Lubartów | **Łukasz Kosiarski Wójt & Kazimierz Danielkiewicz Landwójt** | Wspólne podpisy Wójta i Landwójta Lubartowa |
 | **1810** | ks. `35/43/0/1/10` skan 74 (27 I) | KW | Lubartów | **Sławetny Łukasz Kosiarski Wójt & Rozalia (+ Wójt Jan Kosiarski 1811)** | Zakup ogrodu warzywnego + spis pospólstwa przy wyborach cechu szewskiego (skany 85–90) |
 | **1812** | 27 | U | Lisów | **Wiktoria Miduch** | O: Wojciech Miduch, M: Marianna Praczyk |
+| **1816** | **5** (10 II, g. 12:00) | Z | Lubartów (dom `#393`) | **Agnieszka Kosiarska zd. Wielicka** | **6×prababcia**, lat **67** (ur. 1745/2162), żona Szymona; świadkowie: Łukasz Kosiarski l. 44 i Józef Thorek l. 42 |
 | **1818** | 35 | M | Lubartów | **Paweł Stępiński & Marianna Juka** | On l. 34 wdowiec, Ona l. 33 (c. Mateusza i Franciszki) |
-| **1819** | 53 | M | Lubartów | **Łukasz Kosiarski & Małgorzata Romańska** | On l. 42 wdowiec, Ona l. 18 |
+| **1819** | **100** (2 VIII) | Z | Lubartów (dom `#281`) | **Rozalia Kosiarska zd. Borzęcka** | **1. żona Wójta Łukasza Kosiarskiego** (ślub 1796, lat **37**) |
+| **1819** | 53 | M | Lubartów | **Łukasz Kosiarski & Małgorzata Romańska** | On l. 42 wdowiec, Ona l. 18 (2. żona Wójta — nasza 5×prababcia) |
+| **1820** | **106** (23 VII, g. 20:00) | Z | Lubartów (dom `#326`) | **Szymon Kosiarski** | **6×pradziadek**, lat **82** (ur. ok. 1738), wdowiec; świadkowie: syn Łukasz l. 43, zięciowie Maciej Szabowski i Józef Thorek |
 | **1821** | 6 | M | Lubartów | **Adam Bordzoł & Agnieszka Misiak** | On l. 19 (s. Tomasza i Marianny), Ona l. 17 (c. Stanisława i Antoniny) |
+| **1823** | 54 | M | Lubartów | **Franciszek Danielkiewicz & Katarzyna (Janina) Zmysłowska** | **5×pradziadkowie** — rodzice Karoliny Stępińskiej zd. Danielkiewicz (*1828) |
 | **1824** | 14 | M | Lubartów | **Krzysztof Pytyś & Marianna Tomasiak** | s. Błażeja (†1819/10 Lisów) i Reginy z Panków (†1832/37 Lisów) |
 | **1825** | 180 | U | Lubartów | **Ludwik Stępiński** | O: Paweł Stępiński, M: Marianna Jukowska |
 | **1826** | 5 | M | Lubartów | **Łukasz Socha & Katarzyna Kubik** | On l. 19 (s. Jana i Salomei), Ona c. Dionizego i Katarzyny Ligęzy |
@@ -51,7 +68,9 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | **1833** | 132 | U | Lubartów | **Franciszek Socha** | O: Łukasz Socha, M: Katarzyna Kubik (Denis) |
 | **1835** | 19 | M | Lubartów | **Franciszek Rybicki & Petronela Lipska** | On l. 27 (s. Adama i Marianny), Ona l. 18 (c. Józefa i Marianny) |
 | **1837** | 37 | U | Lubartów | **Józef Wojtyl** | O: Michał Wojtyl, M: Wiktoria Miduch |
-| **1846** | 44 | M | Lubartów | **Ludwik Stępiński & Karolina Danielkiewicz** | Rodzice Jana Stępińskiego |
+| **1838** | **58** (23 V, g. 24:00) | Z | Lubartów | **Jan Danielkiewicz** | **6×pradziadek**, *mularz* i były Burmistrz Kwartalny (zgłaszający syn **Franciszek**!) |
+| **1842** | **75** (26 VI, g. 02:00) | Z | Lubartów | **Franciszek Danielkiewicz** | **5×pradziadek**, *mularz*, s. Jana i Krystyny Kowacz; mąż Katarzyny Zmysłowskiej |
+| **1846** | 44 | M | Lubartów | **Ludwik Stępiński & Karolina Danielkiewicz** | Rodzice Jana Stępińskiego (wniesienie tradycji murarskiej do Stępińskich) |
 | **1852** | 36 | M | Lubartów | **Michał Urban & Marianna Bordzoł** | Rodzice Szymona Urbana |
 | **1855** | 84 | U | Lubartów | **Franciszka Rybicka** | O: Franciszek Rybicki, M: Petronela Lipska |
 | **1856** | 39 | M | Lubartów | **Mikołaj Podleśny & Krystyna Pytyś** | Rodzice Wawrzyńca Podleśnego |
@@ -81,7 +100,7 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 
 ---
 
-## 2. Mapa 9 Rodzinnych Grobów na Cmentarzu Parafii św. Anny w Lubartowie
+## 2. Mapa 12 Rodzinnych Grobów na Cmentarzu Parafii św. Anny w Lubartowie
 
 | Grób | Pochowane osoby | Kim są w Twoim drzewie | Potwierdzenie w metrykach i na płycie |
 | :--- | :--- | :--- | :--- |
@@ -93,4 +112,7 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | **X/438** | Tadeusz Stępiński († 28.03.1957), Stefania z Ozonów († 14.04.1986) | **Rodzony brat Wacława st.** z żoną | Ur. 1902/352, ślub 1927/76 |
 | **XI/7** | Julian Stępiński († 27.06.1976), Janina (1920–1996) | **Rodzony brat Wacława st.** | Ur. 1900/266 |
 | **X/164** | Julian Stępiński (1877–1948), Marianna (1884–1962), Helena (1906–1991) | **Brat stryjeczny (kuzyn) Wacława st.** i świadek w 1919 r. | Syn Franciszka Stępińskiego (*1854/95) |
+| **I/406** | **Tomasz Kosiarski** (1866–1925), **Marianna z Miąców** (1869–1932), Helena (†1911), Marianna Racka (1892–1985) | **Rodzony młodszy brat 3×prababci Marianny Stępińskiej zd. Kosiarskiej (*1863)** | Ur. 1866/277, śl. 1889/10, zm. 1925/227 |
+| **I/399** | **Jan Kosiarski** (1859–1912), **Antonina z Romańskich** (1865–1912), **Julian** (1891–1978), Stanisława z Dereckich (1894–1989), Janusz (1930–2016) | **Prawnuk Wójta Łukasza Kosiarskiego** (z 1. żony Rozalii Borzęckiej, przez Jana *1804 i Antoniego *1830) z rodziną | Ur. 1859/41 i 1865/51, śl. 1887/22, zm. 27.10.1912/244 |
+| **II/58** | **Michał Kosiarski** (*1895, †26.10.1952) | **Syn Jana i Antoniny z grobu I/399** (gałąź Wójta Łukasza Kosiarskiego) | Ur. 1895, zm. 26.10.1952 |
 | **VIII/117** | Jan Wojtyl († 02.06.1967, l. 76), Józefa z Urbanów Wojtyl († 20.06.1981, l. 77) | **Rodzony brat 3×prababci Anieli Wojtyl** (wuj Stanisława Wiącka) | Ślub 1922/71 w Lubartowie |
