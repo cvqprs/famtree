@@ -1,15 +1,18 @@
 {
-  "projekt": "Pełne Dwuskrzydłowe Drzewo 10 Pokoleń: Stępińscy, Podleśni, Wiąckowie i Urbanowie (1746–2026)",
-  "data_aktualizacji": "2026-12-16",
-  "liczba_pokolen": 10,
-  "liczba_osob_gedcom": 85,
-  "zakres_chronologiczny": "ok. 1746–2026",
-  "główne_rody": ["Stępiński", "Podleśny", "Kosiarski", "Wiącek", "Urban", "Wojtyl", "Socha", "Pytyś", "Danielkiewicz", "Romański", "Kubik", "Miduch / Międuch"],
+  "projekt": "Pełne Dwuskrzydłowe Drzewo 12 Pokoleń: Stępińscy, Podleśni, Wiąckowie i Danielkiewiczowie (1661–2026)",
+  "data_aktualizacji": "2026-12-17",
+  "liczba_pokolen": 12,
+  "liczba_osob_gedcom": 98,
+  "zakres_chronologiczny": "1661–2026 (350 lat ciągłej linii od ślubu z 1676 r.)",
+  "główne_rody": ["Stępiński", "Podleśny", "Kosiarski", "Wiącek", "Urban", "Wojtyl", "Socha", "Pytyś", "Danielkiewicz", "Romański", "Kubik", "Miduch / Międuch", "Wielicki", "Krupa", "Borzęcki"],
   "groby_rodzinne_lubartow": [
     { "kwatera": "XX/11", "opis": "Wacław i Wanda Stępińscy (prapradziadkowie), Henryk (†1941) oraz Wacław mł. (†2010, pradziadek)" },
     { "kwatera": "XVI/192", "opis": "Stanisław Wiącek (*1905, †10.01.1941, l. 35) i Aniela z Urbanów Wiącek (*1907, †08.02.1981, l. 74) – rodzice prababci Heleny!" },
     { "kwatera": "X/471", "opis": "Jan Stępiński (*1859, †26.01.1929) i Marianna z Kosiarskich (*1863, †26.04.1946) – 3×pradziadkowie" },
     { "kwatera": "XVIII/34", "opis": "Wawrzyniec Podleśny (*1857, †11.05.1929) – 3×pradziadek z Zagród" },
-    { "kwatera": "XXI/113", "opis": "Mieczysław Wiącek (†2015, brat prababci Heleny) z żoną Aliną (†2016) oraz Janiną Twardzisz i Stanisławem Pytysiem" }
+    { "kwatera": "XXI/113", "opis": "Mieczysław Wiącek (†2015, brat prababci Heleny) z żoną Aliną (†2016) oraz Janiną Twardzisz i Stanisławem Pytysiem" },
+    { "kwatera": "I/406", "opis": "Tomasz Kosiarski (*1860, †1932) – syn Jana Kosiarskiego z domu nr 245, ród wójtowskich Kosiarskich (linia 5×pradziadków)" },
+    { "kwatera": "I/399", "opis": "Kossiarscy – Jan (*1859, †27.10.1912), Antonina z Romańskich (*1863, †07.07.1912) oraz Julian (*1892, †15.01.1978)" },
+    { "kwatera": "II/58", "opis": "Michał Kosiarski (†26.10.1952) – cmentarz parafii św. Anny w Lubartowie" }
   ]
 }
