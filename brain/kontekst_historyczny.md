@@ -43,3 +43,13 @@ Pogłębiona kwerenda archiwalna ujawniła fascynujące szczegóły jego życia:
 
 * **Mikołaj Wiącek (1863–1941)** – Twój 3×pradziadek z linii prababci Heleny – doczekał się aż **trzynaściorga dzieci**: dziewięciorga z pierwszą żoną Zofią Wojtyl (ślub 1882/22) oraz czworga z drugą żoną **Anielą Wojtyl** (ślub 1900/56), w tym Twojego prapradziadka Stanisława (* 1905).
 * **Wawrzyniec Podleśny (1857–1929)** – Twój 3×pradziadek z Zagród – żenił się trzykrotnie (1879 Feliksa Chrust, **1893 w Konopnicy Aleksandra Zienkiewicz**, 1903 Wiktoria z Lalków), mając dziewięcioro dzieci na przestrzeni 26 lat.
+
+---
+
+## 5. Elita Ratusza Lubartowskiego (1755–1810): Wójt Łukasz Kosiarski i Burmistrzowie Danielkiewiczowie
+
+Kwerenda w staropolskich *Księgach wieczystych miasta Lubartowa* (`35/43/0/1/7` z lat 1755–1780 oraz `35/43/0/1/8` z lat 1781–1810 w AP Lublin) ujawniła, że przodkowie ze strony prapradziadka Wacława Stępińskiego należeli w XVIII i na początku XIX wieku do najwyższych władz miejskich Lubartowa:
+* **Sławetny Łukasz Kosiarski (1776–1841, 5×pradziadek):** W 1809 roku (Księstwo Warszawskie) sprawował urząd **Wójta Miasta Lubartowa**. Na skanie 317 (kontrakty z 16.01 i 25.02.1809 r.) zachował się jego własnoręczny podpis: ***„Łukasz Kosiarski Wuit miasta Lubartowa”***. Skany 318 i 320 (21.03 i 19.04.1809 r.) ujawniły ponadto jego pierwszą żonę **Rozalię**, z którą zakupił plac w mieście oraz łączkę *„w krótkich Kątkach”* za 66 złp (po owdowieniu poślubił w 1819 r. Małgorzatę Romańską).
+* **Ród Danielkiewiczów (rodzina 4×prababci Karoliny Stępińskiej z Danielkiewiczów *1828):** W latach **1773–1774** urząd **Landwójta Lubartowa** pełnił **Piotr Danielkiewicz** (skany 348, 368), a w latach **1809–1810** tuż pod wójtem Łukaszem Kosiarskim podpisywał się **Burmistrz Kwartalny Miasta Lubartowa Jan Danielkiewicz** (skany 317, 323).
+* **Pisarz Miejski Jan Józef Kosiarski (1773–1808) i dawni Kosiarscy:** Pierwszą kartę księgi z **1755 r.** otwiera **Kazimierz Kosiarski z żoną Zofią**, a przez ponad 30 lat (**1773–1808**) księgi miasta prowadził **Pisarz Przysięgły Miejski Lubartowski Jan Józef Kosiarski**. Tradycja wójtowska rodu w kluczu lubartowskim sięga aż **1688 r.**, gdy ks. Józef Karol Lubomirski mianował **Franciszka Kosiarskiego** pierwszym wójtem sąsiedniego Firleja.
+* **Ul. Browarna Jukowskich i pełna weryfikacja Przeworska (1782):** Dnia 8 lutego 1809 r. (skan 318) **Tomasz Jukowski** sprzedał za 225 złp chałupkę przy ul. Browarnej w Lubartowie. Z kolei sprawdzenie wszystkich 55 skanów *Inwentarza dóbr przeworskich z 1782 r.* (`1/342/0/1/125`, 321 domów miasta i 7 wsi) potwierdziło, że po wyjeździe Walentego Stępińskiego (1773) w kluczu przeworskim nie pozostał już żaden *Stępka / Stępiński*.

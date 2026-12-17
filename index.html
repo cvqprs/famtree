@@ -38,7 +38,7 @@
           <i class="fa-solid fa-crown mr-1.5"></i> 85 Osób w GEDCOM (10 Pokoleń)
         </span>
         <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
-          <i class="fa-solid fa-scroll mr-1.5"></i> 80+ Metryk i Skanów
+          <i class="fa-solid fa-scroll mr-1.5"></i> 90+ Metryk i Ksiąg Miejskich
         </span>
       </div>
     </div>
@@ -48,7 +48,7 @@
         <i class="fa-solid fa-sitemap mr-1.5"></i> Drzewo 10 Pokoleń (I–X)
       </button>
       <button onclick="switchTab('records')" id="tab-records" class="px-4 py-2.5 text-sm font-semibold rounded-t-lg text-indigo-200 hover:bg-indigo-900/50">
-        <i class="fa-solid fa-book-bible mr-1.5"></i> Katalog Metryk (1754–1941)
+        <i class="fa-solid fa-book-bible mr-1.5"></i> Katalog Metryk i Ksiąg Miejskich (1754–1941)
       </button>
       <button onclick="switchTab('graves')" id="tab-graves" class="px-4 py-2.5 text-sm font-semibold rounded-t-lg text-indigo-200 hover:bg-indigo-900/50">
         <i class="fa-solid fa-monument mr-1.5"></i> Mapa 9 Grobów w Lubartowie
@@ -58,6 +58,17 @@
 
   <main id="view-tree" class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
     <div class="lg:col-span-2 space-y-6">
+      <div class="bg-gradient-to-r from-indigo-950 via-slate-900 to-amber-950 text-white rounded-2xl p-4 sm:p-5 border border-amber-400/40 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300"><i class="fa-solid fa-signature mr-1"></i> Nowe odkrycie w Księgach Wieczystych Lubartowa (1755–1810)</span>
+          <p class="text-xs sm:text-sm text-slate-200 mt-1 leading-relaxed">
+            Twój 5×pradziadek <strong>Łukasz Kosiarski (1776–1841)</strong> był <strong>Wójtem Miasta Lubartowa</strong> (odnaleźliśmy jego własnoręczny podpis z 1809 r. i 1. żonę Rozalię!), a w magistracie zasiadali <strong>Burmistrz Jan Danielkiewicz</strong>, <strong>Landwójt Piotr Danielkiewicz</strong> i <strong>Pisarz Miejski Jan Józef Kosiarski</strong>!
+          </p>
+        </div>
+        <a href="stepinscy-podlesni.html#ratusz-1809" class="shrink-0 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold transition shadow">
+          Zobacz podpis z 1809 r. →
+        </a>
+      </div>
       <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-wrap items-center gap-2 shadow-sm">
         <span class="text-xs font-bold uppercase text-slate-400 mr-1"><i class="fa-solid fa-filter mr-1"></i> Gałąź:</span>
         <button onclick="filterLine('all')" class="line-btn px-3 py-1 rounded-full text-xs font-bold bg-indigo-600 text-white" data-line="all">Całe Drzewo</button>
@@ -123,9 +134,9 @@
         ["Szymon i Jadwiga Kozakowie", "Wieś Baranówka – rodzice Wojciecha Kozaka (* 27.03.1787)"]
       ]},
       { id: "P9_Step", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "stepinski", name: "Walenty Stępiński & Marianna Sopczanka", dates: "Ślub: 07.11.1773 (Lubartów, akt 995) • Walenty żył jeszcze 27.10.1818! • Marianna † 28.03.1809", badge: "Z Przeworska!", info: [
-        ["Szlak Lubomirskich i Sanguszków", "Walenty (ur. ok. 1743–1750) przybył z Przeworska (dóbr Lubomirskich) do Lubartowa książąt Sanguszków po I rozbiorze Polski (1772/1773)"],
+        ["Szlak Lubomirskich i Sanguszków", "Walenty (ur. ok. 1743–1750) przybył z Przeworska (dóbr Lubomirskich) do Lubartowa książąt Sanguszków po I rozbiorze Polski (1772/1773). W całym Inwentarzu dóbr przeworskich z 1782 r. (55 skanów) nie pozostał już żaden Stępka/Stępiński!"],
         ["5 dzieci i ewolucja nazwiska", "Justyna (*1775 Stępka), Franciszka (*1777 Stępka), Antonina (*1779 Stępkowska), Zofia (*1783 Stępka) i jedyny syn Paweł (*27.06.1785 Stępiński)!"],
-        ["Kosiarscy & Romańscy", "W tym samym pokoleniu: Szymon Kosiarski & Agnieszka Wielicka (ślub 12.02.1764, akt 634) oraz Wawrzyniec Romański (*1754) & Marianna Greguła (ślub 1784)"]
+        ["Elita Ratusza Lubartowskiego (1755–1808)", "Szymon Kosiarski & Agnieszka Wielicka (ślub 12.02.1764, akt 634); w księgach wieczystych Lubartowa (35/43/0/1/7): Kazimierz Kosiarski z żoną Zofią (1755), Pisarz Przysięgły Miejski Jan Józef Kosiarski (1773–1808) oraz Landwójt Piotr Danielkiewicz (1773–1774)! Już w 1688 r. pierwszym wójtem Firleja w kluczu lubartowskim był Franciszek Kosiarski!"]
       ]},
       { id: "P9_Pyt", gen: 9, genTitle: "Pokolenie IX • 6×pradziadkowie (I Rzeczpospolita)", line: "podlesny", name: "Błażej Pytyś & Regina z Panków (+ Tomasiakowie)", dates: "Błażej † 1819/10 (Lisów) • Regina † 1832/37 (Lisów)", badge: "Lisów / Zagrody", info: [
         ["Wspólny korzeń z grobem XXI/113", "Z tej samej pary pochodzą zarówno praprababcia Wanda Podleśna, jak i Stanisław Pytyś (†1938) z grobu Mieczysława Wiącka!"]
@@ -138,9 +149,10 @@
         ["Jan Socha (†1817) & Salomea Międuch (* ok. 1760, †1840)", "Gospodarze w Lisowie – Salomea dożyła 80 lat!"],
         ["Dionizy Kubik (* 16.10.1764) & Katarzyna Ligęza", "Ślub w 1792 r. w Brzezinach"]
       ]},
-      { id: "P8_Step", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "stepinski", name: "Sławetny Paweł Stępiński (*1785, szewc, dom nr 126) & Marianna Jukowska + Łukasz Kosiarski (*1776) & Małgorzata Romańska", dates: "Śluby w Lubartowie: 27.10.1818 (akt 35, w obecności ojca Walentego!) oraz 1819 (akt 53)", badge: "Mistrz szewski!", info: [
-        ["Zawód i adres w 1818 r.", "Paweł Stępiński (1785–02.01.1837, akt 4) był mistrzem szewskim w Lubartowie w domu pod nr 126 (1. żona Konstancja prządka †13.07.1818/83; 2. żona Marianna Juka)"],
-        ["Dodatkowo w tym pokoleniu", "Franciszek Danielkiewicz (†1842/75) & Justyna/Katarzyna Zmysłowska oraz Jakub Dziedzic & Franciszka Augustynowicz z Zagród"]
+      { id: "P8_Step", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "stepinski", name: "Sławetny Paweł Stępiński (*1785, szewc, dom nr 126) & Marianna Jukowska + Wójt Miasta Lubartowa Łukasz Kosiarski (*1776) & Małgorzata Romańska", dates: "Wójt Lubartowa (1809, własnoręczny podpis!) • Śluby: 27.10.1818 (akt 35) oraz 1819 (akt 53)", badge: "Wójt & Mistrz szewski!", info: [
+        ["Wójt Miasta Lubartowa (skany 317–320 księgi 35/43/0/1/8)", "Twój 5×pradziadek Sławetny Łukasz Kosiarski (*14.10.1776, †1841) pełnił w 1809 r. urząd Wójta Miasta Lubartowa i własnoręcznie podpisywał księgi wieczyste! Z pierwszą żoną Rozalią kupił 21.03.1809 r. plac, a 19.04.1809 r. łączkę w Lubartowie; owdowiawszy poślubił w 1819 r. Małgorzatę Romańską!"],
+        ["Zawód i adres Stępińskich oraz ul. Browarna Jukowskich", "Paweł Stępiński (1785–02.01.1837, akt 4) był mistrzem szewskim w Lubartowie w domu nr 126 (1. żona Konstancja prządka †13.07.1818/83; 2. żona Marianna Jukowska). W księdze z 08.02.1809 r. Tomasz Jukowski sprzedaje chałupkę przy ul. Browarnej za 225 złp!"],
+        ["Burmistrz Jan Danielkiewicz (1809–1810)", "Franciszek Danielkiewicz (†1842/75) & Justyna/Katarzyna Zmysłowska wywodzili się z rodu władz miejskich: w 1809–1810 r. pod podpisem wójta Łukasza Kosiarskiego podpisywał się Burmistrz Kwartalny Lubartowa Jan Danielkiewicz!"]
       ]},
       { id: "P8_Pod", gen: 8, genTitle: "Pokolenie VIII • 5×pradziadkowie (epoka napoleońska i Królestwo Polskie)", line: "podlesny", name: "Jan Podleśny & Marianna Zdunek (ślub Rudno 1827/15) + Krzysztof Pytyś (* ok. 1800, †1855) & Marianna Tomasiak", dates: "Śluby: 1827/15 (Rudno) oraz 1824/14 (Lubartów)", badge: "Niemce & Lisów", info: [
         ["Pochodzenie Podleśnych (skan 1856/39!)", "Jan Podleśny i Marianna ze Zdunków mieszkali w Niemcach (gdzie ok. 1832 r. urodził się Mikołaj Podleśny), po czym owdowiała Marianna osiadła z synem na Zagrodach!"],
@@ -153,7 +165,7 @@
         ["Dwa śluby w jednym 1826 roku!", "Obie pary 5×pradziadków ze strony praprababci Anieli Urban brały ślub w kościele św. Anny w tym samym 1826 roku (akty nr 5 i nr 8)!"]
       ]},
       { id: "P7_Step", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "stepinski", name: "Ludwik Stępiński (*1825) & Karolina Danielkiewicz (*1828) + Tomasz Kosiarski (*1824) & Tekla Dziedzic (*1839)", dates: "Śluby: 1846/44 oraz 1862/53", badge: "Lubartów", info: [
-        ["Potomstwo", "Rodzice Jana Stępińskiego (*1859) i Marianny Kosiarskiej (*1863)"]
+        ["Potomstwo i dziedzictwo miejskie", "Rodzice Jana Stępińskiego (*1859) i Marianny Kosiarskiej (*1863). Tomasz Kosiarski był synem Wójta Lubartowa Łukasza Kosiarskiego, a Karolina Danielkiewicz pochodziła z rodu Landwójta Piotra (1773) i Burmistrza Jana Danielkiewicza (1809)!"]
       ]},
       { id: "P7_Pod", gen: 7, genTitle: "Pokolenie VII • 4×pradziadkowie (XIX wiek)", line: "podlesny", name: "Mikołaj Podleśny (* ok. 1832 w Niemcach, †1898) & Krystyna Pytyś (*1835 w Lisowie, †1881)", dates: "Ślub: 04.05.1856 r., godz. 13:00, akt 39 (Zagrody)", badge: "Niemce → Zagrody", info: [
         ["Skan 1856/39", "Mikołaj (syn Jana i Marianny Zdunek) urodził się w Niemcach i gospodarował na Zagrodach; Krystyna mieszkała przy matce w Lisowie"]
@@ -192,8 +204,10 @@
 
     const records = [
       ["1754", "30 VII", "Urodzenie", "Łucka", "Wawrzyniec Romański", "O: Józef Romański, M: Marianna"],
-      ["1764", "634 (12 II)", "Ślub", "Lubartów", "Szymon Kosiarski & Agnieszka Wielicka", "Najstarszy ślub linii Kosiarskich"],
+      ["1755", "ks. 35/43/0/1/7 skan 4", "Księga wieczysta", "Lubartów", "Kazimierz Kosiarski & żona Zofia", "Najstarszy wpis rodu Kosiarskich w księdze wieczystej Lubartowa"],
+      ["1764", "634 (12 II)", "Ślub", "Lubartów", "Szymon Kosiarski & Agnieszka Wielicka", "6×pradziadkowie – rodzice Wójta Łukasza Kosiarskiego!"],
       ["1764", "16 X", "Urodzenie", "Brzeziny", "Dionizy (Dominik) Kubik", "O: Maciej Kubik, M: Marianna"],
+      ["1773", "ks. 35/43/0/1/7 skan 348", "Księga wieczysta", "Lubartów (5 III)", "Landwójt Piotr Danielkiewicz & Pisarz Miejski Jan Józef Kosiarski", "Przedstawiciele obu rodów we władzach Magistratu Lubartowa (1773–1808)"],
       ["1773", "995 (7 XI)", "Ślub", "Lubartów", "Walenty Stępiński & Marianna Sopczanka", "Walenty przybyły z PRZEWORSKA!"],
       ["1779", "23 V", "Urodzenie", "Leszkowice", "Franciszka Włodarczyk", "O: Bartłomiej, M: Marianna (żona Jakuba Wojtyla)"],
       ["1783", "liber", "Ślub", "Szczekarków", "Stanisław Misiak & Antonina Bednarz", "Stanisław * ok. 1746, † 1806"],
@@ -205,6 +219,9 @@
       ["1806", "11 X", "Urodzenie", "Lisów", "Łukasz Socha", "O: Jan Socha, M: Salomea Międuch"],
       ["1807", "20 III", "Urodzenie", "Baranówka", "Józef Urban", "O: Kazimierz Urban, M: Katarzyna Pszczoła"],
       ["1807", "22 XI", "Ślub", "Lisów", "Wojciech Miduch & Marianna Praczyk", "Wieś Lisów"],
+      ["1809", "ks. 35/43/0/1/8 skan 317", "Podpisy Magistratu", "Lubartów (16 I / 25 II)", "Łukasz Kosiarski Wójt miasta Lubartowa & Jan Danielkiewicz Burmistrz", "Własnoręczny podpis 5×pradziadka Łukasza Kosiarskiego oraz Burmistrza Kwartalnego!"],
+      ["1809", "ks. 35/43/0/1/8 skan 318", "Kontrakt (8 II)", "Lubartów (ul. Browarna)", "Tomasz Jukowski → Leon Klepaczyński", "Sprzedaż chałupki przy ul. Browarnej za 225 złp (ród 5×prababci Marianny Jukowskiej)"],
+      ["1809", "ks. 35/43/0/1/8 nr 27 i 30", "Zakup ziemi (21 III i 19 IV)", "Lubartów", "Sławetny Łukasz Kosiarski Wójt & 1. żona Rozalia", "Zakup placu od Marianny Żółtańskiej oraz łączki 'w krótkich Kątkach' za 66 złp"],
       ["1818", "35 (27 X)", "Ślub", "Lubartów (dom 126)", "Sławetny Paweł Stępiński (szewc) & Marianna Juka", "W asystencji żyjącego ojca Walentego Stępińskiego!"],
       ["1819", "53", "Ślub", "Lubartów", "Łukasz Kosiarski & Małgorzata Romańska", "5×pradziadkowie"],
       ["1824", "14", "Ślub", "Lubartów", "Krzysztof Pytyś & Marianna Tomasiak", "5×pradziadkowie"],
