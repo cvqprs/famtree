@@ -9,8 +9,10 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | Rok | Akt / Data | Typ | Parafia / Wieś | Osoby główne | Rodzice / Szczegóły z metryki |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1754** | 30 VII | U | Łucka | **Wawrzyniec Romański** | O: Józef Romański, M: Marianna |
-| **1764** | 634 (12 II) | M | Lubartów | **Szymon Kosiarski & Agnieszka Wielicka** | Linia Kosiarskich w Lubartowie |
+| **1755** | ks. `35/43/0/1/7` skan 4 | KW | Lubartów | **Kazimierz Kosiarski & Zofia** | Pierwszy wpis w księdze wieczystej Lubartowa (1755–1780) |
+| **1764** | 634 (12 II) | M | Lubartów | **Szymon Kosiarski & Agnieszka Wielicka** | 6×pradziadkowie – rodzice Wójta Łukasza Kosiarskiego |
 | **1764** | 16 X | U | Brzeziny | **Dionizy (Dominik) Kubik** | O: Maciej Kubik, M: Marianna |
+| **1773** | ks. `35/43/0/1/7` skan 348 | KW | Lubartów | **Piotr Danielkiewicz (Landwójt) & Jan Józef Kosiarski (Pisarz Miejski)** | Urzędnicy Magistratu Lubartowa (1773–1808) |
 | **1773** | 995 (7 XI) | M | Lubartów | **Walenty Stępiński & Marianna Sopczanka** | **On: z Przeworska**, Ona: panna |
 | **1776** | 14 X | U | Lubartów | **Łukasz Kosiarski** | O: Szymon Kosiarski, M: Agnieszka |
 | **1779** | 23 V | U | Leszkowice | **Franciszka Włodarczyk** | O: Bartłomiej Włodarczyk, M: Marianna |
@@ -26,6 +28,9 @@ Kompletny wykaz aktów metrykalnych obu połów drzewa (pradziadka **Wacława St
 | **1806** | 11 X | U | Lisów | **Łukasz Socha** | O: Jan Socha (†1817/141 Lisów), M: Salomea Międuch (†1840/56, l. 80) |
 | **1807** | 20 III | U | Baranówka | **Józef Urban** | O: Kazimierz Urban, M: Katarzyna Pszczoła |
 | **1807** | 22 XI | M | Lisów | **Wojciech Miduch & Marianna Praczyk** | On lat 22, Ona lat 18 |
+| **1809** | ks. `35/43/0/1/8` skan 317 | KW | Lubartów | **Łukasz Kosiarski (Wójt) & Jan Danielkiewicz (Burmistrz)** | **Własnoręczne podpisy z 16.01 i 25.02.1809 r.** |
+| **1809** | ks. `35/43/0/1/8` skan 318 | KW | Lubartów | **Tomasz Jukowski → Leon Klepaczyński (8 II 1809)** | Sprzedaż chałupki przy ul. Browarnej za 225 złp |
+| **1809** | ks. `35/43/0/1/8` nr 27 i 30 | KW | Lubartów | **Sławetny Łukasz Kosiarski Wójt & 1. żona Rozalia** | Zakup placu (21.03.1809) i łączki za 66 złp (19.04.1809) |
 | **1812** | 27 | U | Lisów | **Wiktoria Miduch** | O: Wojciech Miduch, M: Marianna Praczyk |
 | **1818** | 35 | M | Lubartów | **Paweł Stępiński & Marianna Juka** | On l. 34 wdowiec, Ona l. 33 (c. Mateusza i Franciszki) |
 | **1819** | 53 | M | Lubartów | **Łukasz Kosiarski & Małgorzata Romańska** | On l. 42 wdowiec, Ona l. 18 |

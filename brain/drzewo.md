@@ -10,7 +10,7 @@ Kompletna dokumentacja obu skrzydeł pradziadków: **Wacława Stępińskiego (m�
 flowchart TD
     subgraph P9_10_L ["XVIII w.: Korzenie Stępińskich i Podleśnych"]
         Step9["<b>Walenty Stępiński</b> (z Przeworska)<br/>& <b>Marianna Sopczanka</b> (ślub 1773/995)"] --> Step8["Paweł Stępiński (*1785, †1837)<br/>& Marianna Jukowska (ślub 1818/35)"]
-        Kos9["<b>Szymon Kosiarski</b> & <b>Agnieszka Wielicka</b><br/>(ślub 1764/634)"] --> Kos8["Łukasz Kosiarski (*1776, †1841)"]
+        Kos9["<b>Szymon Kosiarski</b> & <b>Agnieszka Wielicka</b><br/>(ślub 1764/634)"] --> Kos8["<b>Wójt Miasta Lubartowa Łukasz Kosiarski</b> (*1776, †1841)<br/><i>1. żona Rozalia (1809) • 2. żona Małgorzata Romańska (1819)</i>"]
         Rom10["Józef i Marianna Romańscy (Łucka)"] --> Rom9["Wawrzyniec Romański (*1754, †1813)<br/>& Marianna Greguła (ślub 1784)"]
         Rom9 --> Malg8["Małgorzata Romańska (* ok. 1801)"]
         Pyt9["Błażej Pytyś (†1819, Lisów) & Regina z Panków<br/>Franciszek Tomasiak & Barbara z Nowaków"] --> Pyt8["Krzysztof Pytyś (* ok. 1800, †1855)<br/>& Marianna Tomasiak (ślub 1824/14)"]
